@@ -1,0 +1,3 @@
+/home/isaclaro05/Desktop/DA2/cmake-build-debug/CMakeFiles/DA2.dir
+/home/isaclaro05/Desktop/DA2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/isaclaro05/Desktop/DA2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
