@@ -1,0 +1,6 @@
+# ninja log v6
+1	47	1744998156400805011	build.ninja	5780dcb333e5a962
+2	48	1744998158104797779	CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o	cd6c9efb32168b8e
+1	607	1744998158103797783	CMakeFiles/DA2.dir/src/main.cpp.o	d35fbaf280b11595
+2	679	1744998158104797779	CMakeFiles/DA2.dir/src/Setup.cpp.o	d0ae6937fd9ae48f
+680	782	1744998158782794904	DA2	b71fd61c7b5b329a

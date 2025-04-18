@@ -1,0 +1,4 @@
+/home/isaclaro05/Desktop/clion/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/home/isaclaro05/Desktop/clion/clion-2024.3.2/bin/ninja/linux/x64/ninja -G Ninja -S /home/isaclaro05/Desktop/DA2 -B /home/isaclaro05/Desktop/DA2/cmake-build-debug
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/isaclaro05/Desktop/DA2/cmake-build-debug
