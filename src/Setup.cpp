@@ -1,8 +1,30 @@
-#include <iostream>
+#include "../include/Setup.h"
 #include <fstream>
 #include <sstream>
-#include "../include/Structs.h"
+#include <iostream>
+#include <iomanip>
 
+// Função para obter o nome do arquivo com base no número
+std::string getPalletFileName(int number) {
+    if (number < 0 || number > 99) {
+        return "";
+    }
+
+    std::ostringstream oss;
+    oss << "../data/Pallets_" << std::setw(2) << std::setfill('0') << number << ".csv";
+    return oss.str();
+}
+std::string getTruckFileName(int number) {
+    if (number < 0 || number > 99) {
+        return "";
+    }
+
+    std::ostringstream oss;
+    oss << "../data/TruckAndPallets_" << std::setw(2) << std::setfill('0') << number << ".csv";
+    return oss.str();
+}
+
+// Função para abrir um arquivo
 std::ifstream openFile(const std::string& filename) {
     std::ifstream file(filename);
     if (!file) {
@@ -11,12 +33,13 @@ std::ifstream openFile(const std::string& filename) {
     return file;
 }
 
-int setPallets(const std::string& filename, Pallet pallets[]) {
+// Função para configurar os pallets, usando um vetor de pallets
+int setPallets(const std::string& filename, std::vector<Pallet>& pallets) {
     std::ifstream file = openFile(filename);
     if (!file) return -1;
 
     std::string line, str_index, str_weight, str_value;
-    getline(file, line); // Ignore header line
+    getline(file, line); // Ignora a linha do cabeçalho
 
     int count = 0;
     while (getline(file, line)) {
@@ -26,24 +49,24 @@ int setPallets(const std::string& filename, Pallet pallets[]) {
         getline(ss, str_value, '\r');
 
         Pallet p;
-        int index = stoi(str_index);
-        p.i = index;
+        p.i = std::stoi(str_index);
         p.w = std::stoi(str_weight);
         p.v = std::stoi(str_value);
 
-        pallets[index-1] = p; // Array starting on 0
+        pallets.push_back(p); // Adiciona o pallet no vetor
         count++;
     }
     file.close();
-    return count; // Check how many pallets the file has
+    return count; // Retorna a quantidade de pallets
 }
 
-void setTruck(const std::string& filename, Truck & truck) {
+// Função para configurar o caminhão
+void setTruck(const std::string& filename, Truck& truck) {
     std::ifstream file = openFile(filename);
     if (!file) return;
 
     std::string line, str_capacity, str_pallets;
-    getline(file, line); // Ignore header line
+    getline(file, line); // Ignora a linha do cabeçalho
 
     getline(file, line);
     std::stringstream ss(line);
@@ -54,4 +77,11 @@ void setTruck(const std::string& filename, Truck & truck) {
     truck.p = std::stoi(str_pallets);
 
     file.close();
+}
+
+// Função para configurar pallets e caminhão
+int setUp(int identifier, std::vector<Pallet>& pallets, Truck& truck) {
+    int palletCount = setPallets(getPalletFileName(identifier), pallets);
+    setTruck(getTruckFileName(identifier), truck);
+    return palletCount; 
 }

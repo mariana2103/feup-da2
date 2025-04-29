@@ -48,19 +48,19 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /home/isaclaro05/Desktop/clion/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake
+CMAKE_COMMAND = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
 
 # The command to remove a file.
-RM = /home/isaclaro05/Desktop/clion/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake -E rm -f
+RM = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/isaclaro05/Desktop/PDA2
+CMAKE_SOURCE_DIR = /Users/marianaalmeida/Desktop/Uni/DA/DA2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/isaclaro05/Desktop/PDA2/cmake-build-debug
+CMAKE_BINARY_DIR = /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /home/isaclaro05/Desktop/PDA2/cmake-build-debug
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
-	/home/isaclaro05/Desktop/clion/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -78,7 +78,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	/home/isaclaro05/Desktop/clion/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/isaclaro05/Desktop/PDA2/cmake-build-debug/CMakeFiles /home/isaclaro05/Desktop/PDA2/cmake-build-debug//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/isaclaro05/Desktop/PDA2/cmake-build-debug/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -117,24 +117,48 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named PDA2
+# Target rules for targets named DA2
 
 # Build rule for target.
-PDA2: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 PDA2
-.PHONY : PDA2
+DA2: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 DA2
+.PHONY : DA2
 
 # fast build rule for target.
-PDA2/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/build
-.PHONY : PDA2/fast
+DA2/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/build
+.PHONY : DA2/fast
+
+src/BruteForce.o: src/BruteForce.cpp.o
+.PHONY : src/BruteForce.o
+
+# target to build an object file
+src/BruteForce.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/BruteForce.cpp.o
+.PHONY : src/BruteForce.cpp.o
+
+src/BruteForce.i: src/BruteForce.cpp.i
+.PHONY : src/BruteForce.i
+
+# target to preprocess a source file
+src/BruteForce.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/BruteForce.cpp.i
+.PHONY : src/BruteForce.cpp.i
+
+src/BruteForce.s: src/BruteForce.cpp.s
+.PHONY : src/BruteForce.s
+
+# target to generate assembly for a file
+src/BruteForce.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/BruteForce.cpp.s
+.PHONY : src/BruteForce.cpp.s
 
 src/DynamicProgramming.o: src/DynamicProgramming.cpp.o
 .PHONY : src/DynamicProgramming.o
 
 # target to build an object file
 src/DynamicProgramming.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/DynamicProgramming.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o
 .PHONY : src/DynamicProgramming.cpp.o
 
 src/DynamicProgramming.i: src/DynamicProgramming.cpp.i
@@ -142,7 +166,7 @@ src/DynamicProgramming.i: src/DynamicProgramming.cpp.i
 
 # target to preprocess a source file
 src/DynamicProgramming.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/DynamicProgramming.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.i
 .PHONY : src/DynamicProgramming.cpp.i
 
 src/DynamicProgramming.s: src/DynamicProgramming.cpp.s
@@ -150,15 +174,87 @@ src/DynamicProgramming.s: src/DynamicProgramming.cpp.s
 
 # target to generate assembly for a file
 src/DynamicProgramming.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/DynamicProgramming.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.s
 .PHONY : src/DynamicProgramming.cpp.s
+
+src/GreedyApproach.o: src/GreedyApproach.cpp.o
+.PHONY : src/GreedyApproach.o
+
+# target to build an object file
+src/GreedyApproach.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o
+.PHONY : src/GreedyApproach.cpp.o
+
+src/GreedyApproach.i: src/GreedyApproach.cpp.i
+.PHONY : src/GreedyApproach.i
+
+# target to preprocess a source file
+src/GreedyApproach.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/GreedyApproach.cpp.i
+.PHONY : src/GreedyApproach.cpp.i
+
+src/GreedyApproach.s: src/GreedyApproach.cpp.s
+.PHONY : src/GreedyApproach.s
+
+# target to generate assembly for a file
+src/GreedyApproach.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/GreedyApproach.cpp.s
+.PHONY : src/GreedyApproach.cpp.s
+
+src/ILP.o: src/ILP.cpp.o
+.PHONY : src/ILP.o
+
+# target to build an object file
+src/ILP.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ILP.cpp.o
+.PHONY : src/ILP.cpp.o
+
+src/ILP.i: src/ILP.cpp.i
+.PHONY : src/ILP.i
+
+# target to preprocess a source file
+src/ILP.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ILP.cpp.i
+.PHONY : src/ILP.cpp.i
+
+src/ILP.s: src/ILP.cpp.s
+.PHONY : src/ILP.s
+
+# target to generate assembly for a file
+src/ILP.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ILP.cpp.s
+.PHONY : src/ILP.cpp.s
+
+src/MenuDisplaying.o: src/MenuDisplaying.cpp.o
+.PHONY : src/MenuDisplaying.o
+
+# target to build an object file
+src/MenuDisplaying.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o
+.PHONY : src/MenuDisplaying.cpp.o
+
+src/MenuDisplaying.i: src/MenuDisplaying.cpp.i
+.PHONY : src/MenuDisplaying.i
+
+# target to preprocess a source file
+src/MenuDisplaying.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.i
+.PHONY : src/MenuDisplaying.cpp.i
+
+src/MenuDisplaying.s: src/MenuDisplaying.cpp.s
+.PHONY : src/MenuDisplaying.s
+
+# target to generate assembly for a file
+src/MenuDisplaying.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.s
+.PHONY : src/MenuDisplaying.cpp.s
 
 src/Setup.o: src/Setup.cpp.o
 .PHONY : src/Setup.o
 
 # target to build an object file
 src/Setup.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/Setup.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.o
 .PHONY : src/Setup.cpp.o
 
 src/Setup.i: src/Setup.cpp.i
@@ -166,7 +262,7 @@ src/Setup.i: src/Setup.cpp.i
 
 # target to preprocess a source file
 src/Setup.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/Setup.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.i
 .PHONY : src/Setup.cpp.i
 
 src/Setup.s: src/Setup.cpp.s
@@ -174,15 +270,39 @@ src/Setup.s: src/Setup.cpp.s
 
 # target to generate assembly for a file
 src/Setup.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/Setup.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.s
 .PHONY : src/Setup.cpp.s
+
+src/UserInput.o: src/UserInput.cpp.o
+.PHONY : src/UserInput.o
+
+# target to build an object file
+src/UserInput.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/UserInput.cpp.o
+.PHONY : src/UserInput.cpp.o
+
+src/UserInput.i: src/UserInput.cpp.i
+.PHONY : src/UserInput.i
+
+# target to preprocess a source file
+src/UserInput.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/UserInput.cpp.i
+.PHONY : src/UserInput.cpp.i
+
+src/UserInput.s: src/UserInput.cpp.s
+.PHONY : src/UserInput.s
+
+# target to generate assembly for a file
+src/UserInput.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/UserInput.cpp.s
+.PHONY : src/UserInput.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
 # target to build an object file
 src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -190,7 +310,7 @@ src/main.i: src/main.cpp.i
 
 # target to preprocess a source file
 src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -198,7 +318,7 @@ src/main.s: src/main.cpp.s
 
 # target to generate assembly for a file
 src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/PDA2.dir/build.make CMakeFiles/PDA2.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
 # Help Target
@@ -209,13 +329,28 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... PDA2"
+	@echo "... DA2"
+	@echo "... src/BruteForce.o"
+	@echo "... src/BruteForce.i"
+	@echo "... src/BruteForce.s"
 	@echo "... src/DynamicProgramming.o"
 	@echo "... src/DynamicProgramming.i"
 	@echo "... src/DynamicProgramming.s"
+	@echo "... src/GreedyApproach.o"
+	@echo "... src/GreedyApproach.i"
+	@echo "... src/GreedyApproach.s"
+	@echo "... src/ILP.o"
+	@echo "... src/ILP.i"
+	@echo "... src/ILP.s"
+	@echo "... src/MenuDisplaying.o"
+	@echo "... src/MenuDisplaying.i"
+	@echo "... src/MenuDisplaying.s"
 	@echo "... src/Setup.o"
 	@echo "... src/Setup.i"
 	@echo "... src/Setup.s"
+	@echo "... src/UserInput.o"
+	@echo "... src/UserInput.i"
+	@echo "... src/UserInput.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
