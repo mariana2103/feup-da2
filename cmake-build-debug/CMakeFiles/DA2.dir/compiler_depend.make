@@ -2824,7 +2824,8 @@ CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o: /Users/marianaalmeida/Desktop/Uni/D
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/16/include/stddef.h \
   /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/16/include/stdint.h \
   /Users/marianaalmeida/Desktop/Uni/DA/DA2/include/Structs.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/include/GreedyApproach.h
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/include/GreedyApproach.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/include/Structs.h
 
 CMakeFiles/DA2.dir/src/ILP.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ILP.cpp \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk/usr/include/Availability.h \
