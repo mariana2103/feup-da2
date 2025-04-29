@@ -6,6 +6,7 @@ struct Pallet {
   int i; // index
   int w; // weight
   int v; // value
+  bool used;
 };
 
 struct Truck {

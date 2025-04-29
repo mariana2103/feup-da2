@@ -8,5 +8,6 @@
 void displayInfo(const std::vector<Pallet>& pallets, const Truck& truck);
 void displayMainMenu();
 void displayDatasetMenu();
+void displayResult(const std::vector<Pallet>& pallets, const std::vector<bool>& usedItems, int maxWeight);
 
 #endif // MENU_UTILS_H

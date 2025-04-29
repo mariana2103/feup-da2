@@ -32,3 +32,31 @@ void displayDatasetMenu() {
     std::cout << "==================================\n";
 }
 
+
+#include <iostream>
+#include <vector>
+#include <iomanip> // for std::setw
+
+void displayResult(const std::vector<Pallet>& pallets, const std::vector<bool>& usedItems, int maxWeight) {
+    int totalWeight = 0;
+    int totalValue = 0;
+
+    std::cout << "======= Selected Pallets =======" << std::endl;
+    std::cout << std::left << std::setw(10) << "Index"
+              << std::setw(10) << "Weight"
+              << std::setw(10) << "Value" << std::endl;
+
+    for (size_t i = 0; i < pallets.size(); ++i) {
+        if (usedItems[i]) {
+            std::cout << std::setw(10) << i
+                      << std::setw(10) << pallets[i].w
+                      << std::setw(10) << pallets[i].v << std::endl;
+            totalWeight += pallets[i].w;
+            totalValue += pallets[i].v;
+        }
+    }
+
+    std::cout << "======= Summary =======" << std::endl;
+    std::cout << "Total Weight: " << totalWeight << " / " << maxWeight << std::endl;
+    std::cout << "Total Value: " << totalValue << std::endl;
+}

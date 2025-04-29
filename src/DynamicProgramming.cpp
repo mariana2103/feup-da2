@@ -3,7 +3,7 @@
 #include <algorithm>  // For std::max
 
 // Fixing the signature for dynamicProgramming and using the correct types
-unsigned int dynamicProgramming(const std::vector<Pallet>& pallets, int maxWeight, std::vector<bool>& usedItems) {
+int dynamicProgramming(const std::vector<Pallet>& pallets, int maxWeight, std::vector<bool>& usedItems) {
     int n = pallets.size();
     std::vector<std::vector<int>> maxValue(n, std::vector<int>(maxWeight + 1, 0));
 

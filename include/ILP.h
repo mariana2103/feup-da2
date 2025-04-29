@@ -6,6 +6,6 @@
 
 
 // Função para executar o algoritmo ILP ou alternativa
-void ilp(std::vector<Pallet>& pallets, Truck& truck);
+int ilp(std::vector<Pallet>& pallets, Truck& truck, std::vector<bool>& solution);
 
 #endif // ILP_H

@@ -4,6 +4,6 @@
 #include <vector>
 #include "../include/Structs.h"
 // Função para executar o algoritmo de Aproximação Gulosa
-void greedyApproach(std::vector<Pallet>& pallets, Truck& truck);
+int greedyApproach(std::vector<Pallet>& pallets, Truck& truck, std::vector<bool>& solution);
 
 #endif // GREEDY_APPROXIMATION_H
