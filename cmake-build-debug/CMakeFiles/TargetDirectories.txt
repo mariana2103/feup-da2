@@ -1,3 +1,3 @@
-/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles/DA2.dir
-/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles/edit_cache.dir
-/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/home/ana-silva/Desktop/DA/DA2/cmake-build-debug/CMakeFiles/DA2.dir
+/home/ana-silva/Desktop/DA/DA2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/ana-silva/Desktop/DA/DA2/cmake-build-debug/CMakeFiles/rebuild_cache.dir

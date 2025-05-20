@@ -1,4 +1,5 @@
-/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /Users/marianaalmeida/Desktop/Uni/DA/DA2 -B /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug
--- Configuring done (0.1s)
+/home/ana-silva/Desktop/DA/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /home/ana-silva/Desktop/DA/DA2 -B /home/ana-silva/Desktop/DA/DA2/cmake-build-debug
+-- Found OR-Tools in system paths: /usr/local/lib/libortools.so
+-- Configuring done (0.0s)
 -- Generating done (0.0s)
--- Build files have been written to: /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug
+-- Build files have been written to: /home/ana-silva/Desktop/DA/DA2/cmake-build-debug

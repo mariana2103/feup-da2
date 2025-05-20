@@ -48,19 +48,19 @@ cmake_force:
 SHELL = /bin/sh
 
 # The CMake executable.
-CMAKE_COMMAND = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake
+CMAKE_COMMAND = /home/ana-silva/Desktop/DA/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake
 
 # The command to remove a file.
-RM = /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E rm -f
+RM = /home/ana-silva/Desktop/DA/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake -E rm -f
 
 # Escaping for special characters.
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /Users/marianaalmeida/Desktop/Uni/DA/DA2
+CMAKE_SOURCE_DIR = /home/ana-silva/Desktop/DA/DA2
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug
+CMAKE_BINARY_DIR = /home/ana-silva/Desktop/DA/DA2/cmake-build-debug
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -68,7 +68,7 @@ CMAKE_BINARY_DIR = /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug
 # Special rule for the target edit_cache
 edit_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "No interactive CMake dialog available..."
-	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
+	/home/ana-silva/Desktop/DA/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake -E echo No\ interactive\ CMake\ dialog\ available.
 .PHONY : edit_cache
 
 # Special rule for the target edit_cache
@@ -78,7 +78,7 @@ edit_cache/fast: edit_cache
 # Special rule for the target rebuild_cache
 rebuild_cache:
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Running CMake to regenerate build system..."
-	/Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+	/home/ana-silva/Desktop/DA/clion-2024.3.2/bin/cmake/linux/x64/bin/cmake --regenerate-during-build -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
 .PHONY : rebuild_cache
 
 # Special rule for the target rebuild_cache
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ana-silva/Desktop/DA/DA2/cmake-build-debug/CMakeFiles /home/ana-silva/Desktop/DA/DA2/cmake-build-debug//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/ana-silva/Desktop/DA/DA2/cmake-build-debug/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -128,30 +128,6 @@ DA2: cmake_check_build_system
 DA2/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/build
 .PHONY : DA2/fast
-
-src/Setup.o: src/Setup.cpp.o
-.PHONY : src/Setup.o
-
-# target to build an object file
-src/Setup.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.o
-.PHONY : src/Setup.cpp.o
-
-src/Setup.i: src/Setup.cpp.i
-.PHONY : src/Setup.i
-
-# target to preprocess a source file
-src/Setup.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.i
-.PHONY : src/Setup.cpp.i
-
-src/Setup.s: src/Setup.cpp.s
-.PHONY : src/Setup.s
-
-# target to generate assembly for a file
-src/Setup.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.s
-.PHONY : src/Setup.cpp.s
 
 src/brute_force.o: src/brute_force.cpp.o
 .PHONY : src/brute_force.o
@@ -345,6 +321,30 @@ src/menu_displaying.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/menu_displaying.cpp.s
 .PHONY : src/menu_displaying.cpp.s
 
+src/setup.o: src/setup.cpp.o
+.PHONY : src/setup.o
+
+# target to build an object file
+src/setup.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/setup.cpp.o
+.PHONY : src/setup.cpp.o
+
+src/setup.i: src/setup.cpp.i
+.PHONY : src/setup.i
+
+# target to preprocess a source file
+src/setup.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/setup.cpp.i
+.PHONY : src/setup.cpp.i
+
+src/setup.s: src/setup.cpp.s
+.PHONY : src/setup.s
+
+# target to generate assembly for a file
+src/setup.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/setup.cpp.s
+.PHONY : src/setup.cpp.s
+
 src/utils.o: src/utils.cpp.o
 .PHONY : src/utils.o
 
@@ -378,9 +378,6 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... DA2"
-	@echo "... src/Setup.o"
-	@echo "... src/Setup.i"
-	@echo "... src/Setup.s"
 	@echo "... src/brute_force.o"
 	@echo "... src/brute_force.i"
 	@echo "... src/brute_force.s"
@@ -405,6 +402,9 @@ help:
 	@echo "... src/menu_displaying.o"
 	@echo "... src/menu_displaying.i"
 	@echo "... src/menu_displaying.s"
+	@echo "... src/setup.o"
+	@echo "... src/setup.i"
+	@echo "... src/setup.s"
 	@echo "... src/utils.o"
 	@echo "... src/utils.i"
 	@echo "... src/utils.s"

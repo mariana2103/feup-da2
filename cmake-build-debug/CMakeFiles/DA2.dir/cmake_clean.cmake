@@ -1,6 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/DA2.dir/src/Setup.cpp.o"
-  "CMakeFiles/DA2.dir/src/Setup.cpp.o.d"
   "CMakeFiles/DA2.dir/src/brute_force.cpp.o"
   "CMakeFiles/DA2.dir/src/brute_force.cpp.o.d"
   "CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o"
@@ -17,6 +15,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/DA2.dir/src/main.cpp.o.d"
   "CMakeFiles/DA2.dir/src/menu_displaying.cpp.o"
   "CMakeFiles/DA2.dir/src/menu_displaying.cpp.o.d"
+  "CMakeFiles/DA2.dir/src/setup.cpp.o"
+  "CMakeFiles/DA2.dir/src/setup.cpp.o.d"
   "CMakeFiles/DA2.dir/src/utils.cpp.o"
   "CMakeFiles/DA2.dir/src/utils.cpp.o.d"
   "DA2"
