@@ -39,38 +39,38 @@ Before building, you need to install it on your system.
 **Ubuntu/Linux**
 
 ```sh
-    # Download OR-Tools
-    wget https://github.com/google/or-tools/releases/download/v9.10/or-tools_amd64_ubuntu-22.04_cpp_v9.10.4067.tar.gz
-    # Or for ARM&$
-    wget https://github.com/google/or-tools/releases/download/v9.10/or-tools_arm64_ubuntu-22.04_cpp_v9.10.4067.tar.gz
+# Download OR-Tools
+wget https://github.com/google/or-tools/releases/download/v9.10/or-tools_amd64_ubuntu-22.04_cpp_v9.10.4067.tar.gz
+# Or for ARM&$
+wget https://github.com/google/or-tools/releases/download/v9.10/or-tools_arm64_ubuntu-22.04_cpp_v9.10.4067.tar.gz
 
-    # Extract
-    tar -xzf or-tools_*_ubuntu-22.04_cpp_v9.10.4067.tar.gz
+# Extract
+tar -xzf or-tools_*_ubuntu-22.04_cpp_v9.10.4067.tar.gz
 
-    # Install
-    cd or-tools_*_ubuntu-22.04_cpp_v9.10.4067
-    sudo cp lib/libortools.so* /usr/local/lib/
-    sudo cp -r include/* /usr/local/include/
-    sudo ldconfig
+# Install
+cd or-tools_*_ubuntu-22.04_cpp_v9.10.4067
+sudo cp lib/libortools.so* /usr/local/lib/
+sudo cp -r include/* /usr/local/include/
+sudo ldconfig
 
-    # Install dependencies
-    sudo apt-get update
-    sudo apt-get install -y libgflags-dev libgoogle-glog-dev libprotobuf-dev
+# Install dependencies
+sudo apt-get update
+sudo apt-get install -y libgflags-dev libgoogle-glog-dev libprotobuf-dev
 ```
 **macOS**
 ```sh
-    # Download OR-Tools
-    curl -LO https://github.com/google/or-tools/releases/download/v9.10/or-tools_arm64_macOS-14.4.1_cpp_v9.10.4067.tar.gz
-    # Or for Intel Macs
-    curl -LO https://github.com/google/or-tools/releases/download/v9.10/or-tools_x86_64_macOS-13.6_cpp_v9.10.4067.tar.gz
-    
-    # Extract
-    tar -xzf or-tools_*_macOS-*.tar.gz
-    
-    # Install
-    cd or-tools_*_macOS-*
-    sudo cp -R lib/* /usr/local/lib/
-    sudo cp -R include/* /usr/local/include/
+# Download OR-Tools
+curl -LO https://github.com/google/or-tools/releases/download/v9.10/or-tools_arm64_macOS-14.4.1_cpp_v9.10.4067.tar.gz
+# Or for Intel Macs
+curl -LO https://github.com/google/or-tools/releases/download/v9.10/or-tools_x86_64_macOS-13.6_cpp_v9.10.4067.tar.gz
+
+# Extract
+tar -xzf or-tools_*_macOS-*.tar.gz
+
+# Install
+cd or-tools_*_macOS-*
+sudo cp -R lib/* /usr/local/lib/
+sudo cp -R include/* /usr/local/include/
 ```
 **Windows**
 1. Download the ZIP file from https://github.com/google/or-tools/releases/tag/v9.10
@@ -80,17 +80,17 @@ Before building, you need to install it on your system.
 
 ### Building the Project
 ```sh
-    # Clone the repository
-    git clone https://github.com/yourusername/DA2.git
-    cd DA2
-    
-    # Create build directory
-    mkdir build
-    cd build
-    
-    # Run CMake
-    cmake ..
-    
-    # Build
-    make
+# Clone the repository
+git clone https://github.com/yourusername/DA2.git
+cd DA2
+
+# Create build directory
+mkdir build
+cd build
+
+# Run CMake
+cmake ..
+
+# Build
+make
 ```
