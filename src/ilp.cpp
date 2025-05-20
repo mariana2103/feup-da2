@@ -1,12 +1,11 @@
 #include <iostream>
 #include "../include/greedy_approach.h"
 #include <vector>
-#include <algorithm>
 #include "ortools/linear_solver/linear_solver.h"
 
 std::vector<bool> ilp(const std::vector<Pallet>& pallets, const Truck& truck, const std::vector<bool>& gaSolution) {
     using namespace operations_research;
-    int n = pallets.size();
+    int n = truck.p;
     int maxWeight = truck.c;
 
     // Create solver instance
@@ -30,9 +29,6 @@ std::vector<bool> ilp(const std::vector<Pallet>& pallets, const Truck& truck, co
     }
     objective->SetMaximization();
 
-    // Optional: Fix some variables from GA solution to limit search space (or prioritize them)
-    // For example, fix variables where gaSolution[i] == 1 to 1 or let them free
-
     // Solve
     const MPSolver::ResultStatus result_status = solver->Solve();
 
@@ -42,7 +38,6 @@ std::vector<bool> ilp(const std::vector<Pallet>& pallets, const Truck& truck, co
             refinedSolution[i] = (x[i]->solution_value() > 0.5);
         }
     } else {
-        // If no optimal found, fallback to GA solution
         refinedSolution = gaSolution;
     }
 

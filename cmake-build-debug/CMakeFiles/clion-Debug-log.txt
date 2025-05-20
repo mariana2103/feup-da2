@@ -1,7 +1,4 @@
 /Applications/CLion.app/Contents/bin/cmake/mac/aarch64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -G "Unix Makefiles" -S /Users/marianaalmeida/Desktop/Uni/DA/DA2 -B /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug
-CMake Error at CMakeLists.txt:47 (target_link_libraries):
-  Cannot specify link libraries for target "DA2" which is not built by this
-  project.
-
-
--- Configuring incomplete, errors occurred!
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug

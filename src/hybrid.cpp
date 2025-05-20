@@ -7,10 +7,9 @@
 
 
 void hybridKnapsack(std::vector<Pallet>& pallets, Truck& truck){
-    // Run GA to get candidate solutions
-    auto candidates = geneticKnapsack(pallets, truck);
 
-    // Refine each candidate with ILP
+    std::vector<std::vector<bool>> candidates = geneticKnapsack(pallets, truck);
+
     std::vector<bool> bestSolution;
     int bestValue = 0;
 
@@ -31,7 +30,6 @@ void hybridKnapsack(std::vector<Pallet>& pallets, Truck& truck){
         }
     }
 
-    // Update pallets with best solution found
     for (int i = 0; i < pallets.size(); i++) {
         pallets[i].used = bestSolution[i];
     }
