@@ -129,126 +129,6 @@ DA2/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/build
 .PHONY : DA2/fast
 
-src/BruteForce.o: src/BruteForce.cpp.o
-.PHONY : src/BruteForce.o
-
-# target to build an object file
-src/BruteForce.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/BruteForce.cpp.o
-.PHONY : src/BruteForce.cpp.o
-
-src/BruteForce.i: src/BruteForce.cpp.i
-.PHONY : src/BruteForce.i
-
-# target to preprocess a source file
-src/BruteForce.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/BruteForce.cpp.i
-.PHONY : src/BruteForce.cpp.i
-
-src/BruteForce.s: src/BruteForce.cpp.s
-.PHONY : src/BruteForce.s
-
-# target to generate assembly for a file
-src/BruteForce.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/BruteForce.cpp.s
-.PHONY : src/BruteForce.cpp.s
-
-src/DynamicProgramming.o: src/DynamicProgramming.cpp.o
-.PHONY : src/DynamicProgramming.o
-
-# target to build an object file
-src/DynamicProgramming.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o
-.PHONY : src/DynamicProgramming.cpp.o
-
-src/DynamicProgramming.i: src/DynamicProgramming.cpp.i
-.PHONY : src/DynamicProgramming.i
-
-# target to preprocess a source file
-src/DynamicProgramming.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.i
-.PHONY : src/DynamicProgramming.cpp.i
-
-src/DynamicProgramming.s: src/DynamicProgramming.cpp.s
-.PHONY : src/DynamicProgramming.s
-
-# target to generate assembly for a file
-src/DynamicProgramming.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.s
-.PHONY : src/DynamicProgramming.cpp.s
-
-src/GreedyApproach.o: src/GreedyApproach.cpp.o
-.PHONY : src/GreedyApproach.o
-
-# target to build an object file
-src/GreedyApproach.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o
-.PHONY : src/GreedyApproach.cpp.o
-
-src/GreedyApproach.i: src/GreedyApproach.cpp.i
-.PHONY : src/GreedyApproach.i
-
-# target to preprocess a source file
-src/GreedyApproach.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/GreedyApproach.cpp.i
-.PHONY : src/GreedyApproach.cpp.i
-
-src/GreedyApproach.s: src/GreedyApproach.cpp.s
-.PHONY : src/GreedyApproach.s
-
-# target to generate assembly for a file
-src/GreedyApproach.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/GreedyApproach.cpp.s
-.PHONY : src/GreedyApproach.cpp.s
-
-src/ILP.o: src/ILP.cpp.o
-.PHONY : src/ILP.o
-
-# target to build an object file
-src/ILP.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ILP.cpp.o
-.PHONY : src/ILP.cpp.o
-
-src/ILP.i: src/ILP.cpp.i
-.PHONY : src/ILP.i
-
-# target to preprocess a source file
-src/ILP.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ILP.cpp.i
-.PHONY : src/ILP.cpp.i
-
-src/ILP.s: src/ILP.cpp.s
-.PHONY : src/ILP.s
-
-# target to generate assembly for a file
-src/ILP.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ILP.cpp.s
-.PHONY : src/ILP.cpp.s
-
-src/MenuDisplaying.o: src/MenuDisplaying.cpp.o
-.PHONY : src/MenuDisplaying.o
-
-# target to build an object file
-src/MenuDisplaying.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o
-.PHONY : src/MenuDisplaying.cpp.o
-
-src/MenuDisplaying.i: src/MenuDisplaying.cpp.i
-.PHONY : src/MenuDisplaying.i
-
-# target to preprocess a source file
-src/MenuDisplaying.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.i
-.PHONY : src/MenuDisplaying.cpp.i
-
-src/MenuDisplaying.s: src/MenuDisplaying.cpp.s
-.PHONY : src/MenuDisplaying.s
-
-# target to generate assembly for a file
-src/MenuDisplaying.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.s
-.PHONY : src/MenuDisplaying.cpp.s
-
 src/Setup.o: src/Setup.cpp.o
 .PHONY : src/Setup.o
 
@@ -273,29 +153,149 @@ src/Setup.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/Setup.cpp.s
 .PHONY : src/Setup.cpp.s
 
-src/UserInput.o: src/UserInput.cpp.o
-.PHONY : src/UserInput.o
+src/brute_force.o: src/brute_force.cpp.o
+.PHONY : src/brute_force.o
 
 # target to build an object file
-src/UserInput.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/UserInput.cpp.o
-.PHONY : src/UserInput.cpp.o
+src/brute_force.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/brute_force.cpp.o
+.PHONY : src/brute_force.cpp.o
 
-src/UserInput.i: src/UserInput.cpp.i
-.PHONY : src/UserInput.i
+src/brute_force.i: src/brute_force.cpp.i
+.PHONY : src/brute_force.i
 
 # target to preprocess a source file
-src/UserInput.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/UserInput.cpp.i
-.PHONY : src/UserInput.cpp.i
+src/brute_force.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/brute_force.cpp.i
+.PHONY : src/brute_force.cpp.i
 
-src/UserInput.s: src/UserInput.cpp.s
-.PHONY : src/UserInput.s
+src/brute_force.s: src/brute_force.cpp.s
+.PHONY : src/brute_force.s
 
 # target to generate assembly for a file
-src/UserInput.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/UserInput.cpp.s
-.PHONY : src/UserInput.cpp.s
+src/brute_force.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/brute_force.cpp.s
+.PHONY : src/brute_force.cpp.s
+
+src/dynamic_programming.o: src/dynamic_programming.cpp.o
+.PHONY : src/dynamic_programming.o
+
+# target to build an object file
+src/dynamic_programming.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o
+.PHONY : src/dynamic_programming.cpp.o
+
+src/dynamic_programming.i: src/dynamic_programming.cpp.i
+.PHONY : src/dynamic_programming.i
+
+# target to preprocess a source file
+src/dynamic_programming.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/dynamic_programming.cpp.i
+.PHONY : src/dynamic_programming.cpp.i
+
+src/dynamic_programming.s: src/dynamic_programming.cpp.s
+.PHONY : src/dynamic_programming.s
+
+# target to generate assembly for a file
+src/dynamic_programming.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/dynamic_programming.cpp.s
+.PHONY : src/dynamic_programming.cpp.s
+
+src/genetic_knapsack.o: src/genetic_knapsack.cpp.o
+.PHONY : src/genetic_knapsack.o
+
+# target to build an object file
+src/genetic_knapsack.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o
+.PHONY : src/genetic_knapsack.cpp.o
+
+src/genetic_knapsack.i: src/genetic_knapsack.cpp.i
+.PHONY : src/genetic_knapsack.i
+
+# target to preprocess a source file
+src/genetic_knapsack.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.i
+.PHONY : src/genetic_knapsack.cpp.i
+
+src/genetic_knapsack.s: src/genetic_knapsack.cpp.s
+.PHONY : src/genetic_knapsack.s
+
+# target to generate assembly for a file
+src/genetic_knapsack.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.s
+.PHONY : src/genetic_knapsack.cpp.s
+
+src/greedy_approach.o: src/greedy_approach.cpp.o
+.PHONY : src/greedy_approach.o
+
+# target to build an object file
+src/greedy_approach.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/greedy_approach.cpp.o
+.PHONY : src/greedy_approach.cpp.o
+
+src/greedy_approach.i: src/greedy_approach.cpp.i
+.PHONY : src/greedy_approach.i
+
+# target to preprocess a source file
+src/greedy_approach.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/greedy_approach.cpp.i
+.PHONY : src/greedy_approach.cpp.i
+
+src/greedy_approach.s: src/greedy_approach.cpp.s
+.PHONY : src/greedy_approach.s
+
+# target to generate assembly for a file
+src/greedy_approach.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/greedy_approach.cpp.s
+.PHONY : src/greedy_approach.cpp.s
+
+src/hybrid.o: src/hybrid.cpp.o
+.PHONY : src/hybrid.o
+
+# target to build an object file
+src/hybrid.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/hybrid.cpp.o
+.PHONY : src/hybrid.cpp.o
+
+src/hybrid.i: src/hybrid.cpp.i
+.PHONY : src/hybrid.i
+
+# target to preprocess a source file
+src/hybrid.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/hybrid.cpp.i
+.PHONY : src/hybrid.cpp.i
+
+src/hybrid.s: src/hybrid.cpp.s
+.PHONY : src/hybrid.s
+
+# target to generate assembly for a file
+src/hybrid.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/hybrid.cpp.s
+.PHONY : src/hybrid.cpp.s
+
+src/ilp.o: src/ilp.cpp.o
+.PHONY : src/ilp.o
+
+# target to build an object file
+src/ilp.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ilp.cpp.o
+.PHONY : src/ilp.cpp.o
+
+src/ilp.i: src/ilp.cpp.i
+.PHONY : src/ilp.i
+
+# target to preprocess a source file
+src/ilp.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ilp.cpp.i
+.PHONY : src/ilp.cpp.i
+
+src/ilp.s: src/ilp.cpp.s
+.PHONY : src/ilp.s
+
+# target to generate assembly for a file
+src/ilp.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/ilp.cpp.s
+.PHONY : src/ilp.cpp.s
 
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
@@ -321,6 +321,54 @@ src/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
+src/menu_displaying.o: src/menu_displaying.cpp.o
+.PHONY : src/menu_displaying.o
+
+# target to build an object file
+src/menu_displaying.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/menu_displaying.cpp.o
+.PHONY : src/menu_displaying.cpp.o
+
+src/menu_displaying.i: src/menu_displaying.cpp.i
+.PHONY : src/menu_displaying.i
+
+# target to preprocess a source file
+src/menu_displaying.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/menu_displaying.cpp.i
+.PHONY : src/menu_displaying.cpp.i
+
+src/menu_displaying.s: src/menu_displaying.cpp.s
+.PHONY : src/menu_displaying.s
+
+# target to generate assembly for a file
+src/menu_displaying.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/menu_displaying.cpp.s
+.PHONY : src/menu_displaying.cpp.s
+
+src/utils.o: src/utils.cpp.o
+.PHONY : src/utils.o
+
+# target to build an object file
+src/utils.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/utils.cpp.o
+.PHONY : src/utils.cpp.o
+
+src/utils.i: src/utils.cpp.i
+.PHONY : src/utils.i
+
+# target to preprocess a source file
+src/utils.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/utils.cpp.i
+.PHONY : src/utils.cpp.i
+
+src/utils.s: src/utils.cpp.s
+.PHONY : src/utils.s
+
+# target to generate assembly for a file
+src/utils.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/DA2.dir/build.make CMakeFiles/DA2.dir/src/utils.cpp.s
+.PHONY : src/utils.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -330,30 +378,36 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... DA2"
-	@echo "... src/BruteForce.o"
-	@echo "... src/BruteForce.i"
-	@echo "... src/BruteForce.s"
-	@echo "... src/DynamicProgramming.o"
-	@echo "... src/DynamicProgramming.i"
-	@echo "... src/DynamicProgramming.s"
-	@echo "... src/GreedyApproach.o"
-	@echo "... src/GreedyApproach.i"
-	@echo "... src/GreedyApproach.s"
-	@echo "... src/ILP.o"
-	@echo "... src/ILP.i"
-	@echo "... src/ILP.s"
-	@echo "... src/MenuDisplaying.o"
-	@echo "... src/MenuDisplaying.i"
-	@echo "... src/MenuDisplaying.s"
 	@echo "... src/Setup.o"
 	@echo "... src/Setup.i"
 	@echo "... src/Setup.s"
-	@echo "... src/UserInput.o"
-	@echo "... src/UserInput.i"
-	@echo "... src/UserInput.s"
+	@echo "... src/brute_force.o"
+	@echo "... src/brute_force.i"
+	@echo "... src/brute_force.s"
+	@echo "... src/dynamic_programming.o"
+	@echo "... src/dynamic_programming.i"
+	@echo "... src/dynamic_programming.s"
+	@echo "... src/genetic_knapsack.o"
+	@echo "... src/genetic_knapsack.i"
+	@echo "... src/genetic_knapsack.s"
+	@echo "... src/greedy_approach.o"
+	@echo "... src/greedy_approach.i"
+	@echo "... src/greedy_approach.s"
+	@echo "... src/hybrid.o"
+	@echo "... src/hybrid.i"
+	@echo "... src/hybrid.s"
+	@echo "... src/ilp.o"
+	@echo "... src/ilp.i"
+	@echo "... src/ilp.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... src/menu_displaying.o"
+	@echo "... src/menu_displaying.i"
+	@echo "... src/menu_displaying.s"
+	@echo "... src/utils.o"
+	@echo "... src/utils.i"
+	@echo "... src/utils.s"
 .PHONY : help
 
 

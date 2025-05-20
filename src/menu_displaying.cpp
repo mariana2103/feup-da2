@@ -1,9 +1,12 @@
 #include <iostream>
-#include "../include/MenuDisplaying.h"
+#include <vector>
+#include <iomanip>
+#include <string>
+#include "../include/menu_displaying.h"
 
 void displayInfo(const std::vector<Pallet>& pallets, const Truck& truck) {
-    int palletCount = pallets.size();
-    for (int i = 0; i < palletCount; i++) {
+    size_t palletCount = pallets.size();
+    for (size_t i = 0; i < palletCount; i++) {
         std::cout << "Index: " << pallets[i].i << std::endl;
         std::cout << "Weight: " << pallets[i].w << std::endl;
         std::cout << "Value: " << pallets[i].v << std::endl;
@@ -21,8 +24,9 @@ void displayMainMenu() {
     std::cout << "1. Exhaustive (Brute-Force) Approach\n";
     std::cout << "2. Dynamic Programming Approach\n";
     std::cout << "3. Approximation Algorithm (Greedy Approach)\n";
-    std::cout << "4. Integer Linear Programming (ILP) or Alternative Method\n";
-    std::cout << "5. Exit\n";
+    std::cout << "4. Genetic Algorithm\n";
+    std::cout << "5. Run All and Compare\n";
+    std::cout << "6. Exit\n";
     std::cout << "==================================\n";
 }
 
@@ -32,12 +36,7 @@ void displayDatasetMenu() {
     std::cout << "==================================\n";
 }
 
-
-#include <iostream>
-#include <vector>
-#include <iomanip> // for std::setw
-
-void displayResult(const std::vector<Pallet>& pallets, const std::vector<bool>& usedItems, int maxWeight) {
+void displayResult(const std::vector<Pallet>& pallets, int maxWeight) {
     int totalWeight = 0;
     int totalValue = 0;
 
@@ -47,7 +46,7 @@ void displayResult(const std::vector<Pallet>& pallets, const std::vector<bool>& 
               << std::setw(10) << "Value" << std::endl;
 
     for (size_t i = 0; i < pallets.size(); ++i) {
-        if (usedItems[i]) {
+        if (pallets[i].used) {
             std::cout << std::setw(10) << i
                       << std::setw(10) << pallets[i].w
                       << std::setw(10) << pallets[i].v << std::endl;
@@ -59,4 +58,26 @@ void displayResult(const std::vector<Pallet>& pallets, const std::vector<bool>& 
     std::cout << "======= Summary =======" << std::endl;
     std::cout << "Total Weight: " << totalWeight << " / " << maxWeight << std::endl;
     std::cout << "Total Value: " << totalValue << std::endl;
+}
+
+void displayMultipleResult(std::vector<Pallet>& pallets, const std::vector<std::vector<bool>>& allUsedItems, int maxWeight) {
+    std::vector<std::string> algorithmNames = {
+        "Brute Force",
+        "Dynamic Programming",
+        "Greedy",
+        "Genetic"
+    };
+
+    for (size_t i = 0; i < allUsedItems.size(); ++i) {
+        std::cout << "\n==========================================" << std::endl;
+        std::string algoName = (i < algorithmNames.size()) ? algorithmNames[i] : "Unknown Algorithm";
+        std::cout << "Algorithm: " << algoName << std::endl;
+        std::cout << "==========================================" << std::endl;
+
+        // Setar o vetor used dos pallets conforme allUsedItems[i]
+        for (size_t j = 0; j < pallets.size() && j < allUsedItems[i].size(); ++j) {
+            pallets[j].used = allUsedItems[i][j];
+        }
+        displayResult(pallets, maxWeight);
+    }
 }

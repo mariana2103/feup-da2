@@ -69,94 +69,80 @@ include CMakeFiles/DA2.dir/progress.make
 # Include the compile flags for this target's objects.
 include CMakeFiles/DA2.dir/flags.make
 
-CMakeFiles/DA2.dir/src/main.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/main.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp
-CMakeFiles/DA2.dir/src/main.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/DA2.dir/src/main.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/main.cpp.o -MF CMakeFiles/DA2.dir/src/main.cpp.o.d -o CMakeFiles/DA2.dir/src/main.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp
+CMakeFiles/DA2.dir/src/brute_force.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/brute_force.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/brute_force.cpp
+CMakeFiles/DA2.dir/src/brute_force.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/DA2.dir/src/brute_force.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/brute_force.cpp.o -MF CMakeFiles/DA2.dir/src/brute_force.cpp.o.d -o CMakeFiles/DA2.dir/src/brute_force.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/brute_force.cpp
 
-CMakeFiles/DA2.dir/src/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/main.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp > CMakeFiles/DA2.dir/src/main.cpp.i
+CMakeFiles/DA2.dir/src/brute_force.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/brute_force.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/brute_force.cpp > CMakeFiles/DA2.dir/src/brute_force.cpp.i
 
-CMakeFiles/DA2.dir/src/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/main.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp -o CMakeFiles/DA2.dir/src/main.cpp.s
+CMakeFiles/DA2.dir/src/brute_force.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/brute_force.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/brute_force.cpp -o CMakeFiles/DA2.dir/src/brute_force.cpp.s
 
-CMakeFiles/DA2.dir/src/BruteForce.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/BruteForce.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/BruteForce.cpp
-CMakeFiles/DA2.dir/src/BruteForce.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/DA2.dir/src/BruteForce.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/BruteForce.cpp.o -MF CMakeFiles/DA2.dir/src/BruteForce.cpp.o.d -o CMakeFiles/DA2.dir/src/BruteForce.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/BruteForce.cpp
+CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/dynamic_programming.cpp
+CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o -MF CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o.d -o CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/dynamic_programming.cpp
 
-CMakeFiles/DA2.dir/src/BruteForce.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/BruteForce.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/BruteForce.cpp > CMakeFiles/DA2.dir/src/BruteForce.cpp.i
+CMakeFiles/DA2.dir/src/dynamic_programming.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/dynamic_programming.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/dynamic_programming.cpp > CMakeFiles/DA2.dir/src/dynamic_programming.cpp.i
 
-CMakeFiles/DA2.dir/src/BruteForce.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/BruteForce.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/BruteForce.cpp -o CMakeFiles/DA2.dir/src/BruteForce.cpp.s
+CMakeFiles/DA2.dir/src/dynamic_programming.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/dynamic_programming.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/dynamic_programming.cpp -o CMakeFiles/DA2.dir/src/dynamic_programming.cpp.s
 
-CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/DynamicProgramming.cpp
-CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o -MF CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o.d -o CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/DynamicProgramming.cpp
+CMakeFiles/DA2.dir/src/greedy_approach.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/greedy_approach.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/greedy_approach.cpp
+CMakeFiles/DA2.dir/src/greedy_approach.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/DA2.dir/src/greedy_approach.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/greedy_approach.cpp.o -MF CMakeFiles/DA2.dir/src/greedy_approach.cpp.o.d -o CMakeFiles/DA2.dir/src/greedy_approach.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/greedy_approach.cpp
 
-CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/DynamicProgramming.cpp > CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.i
+CMakeFiles/DA2.dir/src/greedy_approach.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/greedy_approach.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/greedy_approach.cpp > CMakeFiles/DA2.dir/src/greedy_approach.cpp.i
 
-CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/DynamicProgramming.cpp -o CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.s
+CMakeFiles/DA2.dir/src/greedy_approach.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/greedy_approach.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/greedy_approach.cpp -o CMakeFiles/DA2.dir/src/greedy_approach.cpp.s
 
-CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/GreedyApproach.cpp
-CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o -MF CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o.d -o CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/GreedyApproach.cpp
+CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/genetic_knapsack.cpp
+CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o -MF CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o.d -o CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/genetic_knapsack.cpp
 
-CMakeFiles/DA2.dir/src/GreedyApproach.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/GreedyApproach.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/GreedyApproach.cpp > CMakeFiles/DA2.dir/src/GreedyApproach.cpp.i
+CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/genetic_knapsack.cpp > CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.i
 
-CMakeFiles/DA2.dir/src/GreedyApproach.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/GreedyApproach.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/GreedyApproach.cpp -o CMakeFiles/DA2.dir/src/GreedyApproach.cpp.s
+CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/genetic_knapsack.cpp -o CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.s
 
-CMakeFiles/DA2.dir/src/ILP.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/ILP.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ILP.cpp
-CMakeFiles/DA2.dir/src/ILP.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/DA2.dir/src/ILP.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/ILP.cpp.o -MF CMakeFiles/DA2.dir/src/ILP.cpp.o.d -o CMakeFiles/DA2.dir/src/ILP.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ILP.cpp
+CMakeFiles/DA2.dir/src/menu_displaying.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/menu_displaying.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/menu_displaying.cpp
+CMakeFiles/DA2.dir/src/menu_displaying.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/DA2.dir/src/menu_displaying.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/menu_displaying.cpp.o -MF CMakeFiles/DA2.dir/src/menu_displaying.cpp.o.d -o CMakeFiles/DA2.dir/src/menu_displaying.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/menu_displaying.cpp
 
-CMakeFiles/DA2.dir/src/ILP.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/ILP.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ILP.cpp > CMakeFiles/DA2.dir/src/ILP.cpp.i
+CMakeFiles/DA2.dir/src/menu_displaying.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/menu_displaying.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/menu_displaying.cpp > CMakeFiles/DA2.dir/src/menu_displaying.cpp.i
 
-CMakeFiles/DA2.dir/src/ILP.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/ILP.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ILP.cpp -o CMakeFiles/DA2.dir/src/ILP.cpp.s
-
-CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/MenuDisplaying.cpp
-CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o -MF CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o.d -o CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/MenuDisplaying.cpp
-
-CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/MenuDisplaying.cpp > CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.i
-
-CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/MenuDisplaying.cpp -o CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.s
+CMakeFiles/DA2.dir/src/menu_displaying.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/menu_displaying.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/menu_displaying.cpp -o CMakeFiles/DA2.dir/src/menu_displaying.cpp.s
 
 CMakeFiles/DA2.dir/src/Setup.cpp.o: CMakeFiles/DA2.dir/flags.make
 CMakeFiles/DA2.dir/src/Setup.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/Setup.cpp
 CMakeFiles/DA2.dir/src/Setup.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/DA2.dir/src/Setup.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/DA2.dir/src/Setup.cpp.o"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/Setup.cpp.o -MF CMakeFiles/DA2.dir/src/Setup.cpp.o.d -o CMakeFiles/DA2.dir/src/Setup.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/Setup.cpp
 
 CMakeFiles/DA2.dir/src/Setup.cpp.i: cmake_force
@@ -167,45 +153,92 @@ CMakeFiles/DA2.dir/src/Setup.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/Setup.cpp.s"
 	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/Setup.cpp -o CMakeFiles/DA2.dir/src/Setup.cpp.s
 
-CMakeFiles/DA2.dir/src/UserInput.cpp.o: CMakeFiles/DA2.dir/flags.make
-CMakeFiles/DA2.dir/src/UserInput.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/UserInput.cpp
-CMakeFiles/DA2.dir/src/UserInput.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/DA2.dir/src/UserInput.cpp.o"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/UserInput.cpp.o -MF CMakeFiles/DA2.dir/src/UserInput.cpp.o.d -o CMakeFiles/DA2.dir/src/UserInput.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/UserInput.cpp
+CMakeFiles/DA2.dir/src/utils.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/utils.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/utils.cpp
+CMakeFiles/DA2.dir/src/utils.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/DA2.dir/src/utils.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/utils.cpp.o -MF CMakeFiles/DA2.dir/src/utils.cpp.o.d -o CMakeFiles/DA2.dir/src/utils.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/utils.cpp
 
-CMakeFiles/DA2.dir/src/UserInput.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/UserInput.cpp.i"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/UserInput.cpp > CMakeFiles/DA2.dir/src/UserInput.cpp.i
+CMakeFiles/DA2.dir/src/utils.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/utils.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/utils.cpp > CMakeFiles/DA2.dir/src/utils.cpp.i
 
-CMakeFiles/DA2.dir/src/UserInput.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/UserInput.cpp.s"
-	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/UserInput.cpp -o CMakeFiles/DA2.dir/src/UserInput.cpp.s
+CMakeFiles/DA2.dir/src/utils.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/utils.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/utils.cpp -o CMakeFiles/DA2.dir/src/utils.cpp.s
+
+CMakeFiles/DA2.dir/src/main.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/main.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp
+CMakeFiles/DA2.dir/src/main.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/DA2.dir/src/main.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/main.cpp.o -MF CMakeFiles/DA2.dir/src/main.cpp.o.d -o CMakeFiles/DA2.dir/src/main.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp
+
+CMakeFiles/DA2.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/main.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp > CMakeFiles/DA2.dir/src/main.cpp.i
+
+CMakeFiles/DA2.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/main.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/main.cpp -o CMakeFiles/DA2.dir/src/main.cpp.s
+
+CMakeFiles/DA2.dir/src/ilp.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/ilp.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ilp.cpp
+CMakeFiles/DA2.dir/src/ilp.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/DA2.dir/src/ilp.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/ilp.cpp.o -MF CMakeFiles/DA2.dir/src/ilp.cpp.o.d -o CMakeFiles/DA2.dir/src/ilp.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ilp.cpp
+
+CMakeFiles/DA2.dir/src/ilp.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/ilp.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ilp.cpp > CMakeFiles/DA2.dir/src/ilp.cpp.i
+
+CMakeFiles/DA2.dir/src/ilp.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/ilp.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/ilp.cpp -o CMakeFiles/DA2.dir/src/ilp.cpp.s
+
+CMakeFiles/DA2.dir/src/hybrid.cpp.o: CMakeFiles/DA2.dir/flags.make
+CMakeFiles/DA2.dir/src/hybrid.cpp.o: /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/hybrid.cpp
+CMakeFiles/DA2.dir/src/hybrid.cpp.o: CMakeFiles/DA2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/DA2.dir/src/hybrid.cpp.o"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/DA2.dir/src/hybrid.cpp.o -MF CMakeFiles/DA2.dir/src/hybrid.cpp.o.d -o CMakeFiles/DA2.dir/src/hybrid.cpp.o -c /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/hybrid.cpp
+
+CMakeFiles/DA2.dir/src/hybrid.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/DA2.dir/src/hybrid.cpp.i"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/hybrid.cpp > CMakeFiles/DA2.dir/src/hybrid.cpp.i
+
+CMakeFiles/DA2.dir/src/hybrid.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/DA2.dir/src/hybrid.cpp.s"
+	/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/hybrid.cpp -o CMakeFiles/DA2.dir/src/hybrid.cpp.s
 
 # Object files for target DA2
 DA2_OBJECTS = \
-"CMakeFiles/DA2.dir/src/main.cpp.o" \
-"CMakeFiles/DA2.dir/src/BruteForce.cpp.o" \
-"CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o" \
-"CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o" \
-"CMakeFiles/DA2.dir/src/ILP.cpp.o" \
-"CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o" \
+"CMakeFiles/DA2.dir/src/brute_force.cpp.o" \
+"CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o" \
+"CMakeFiles/DA2.dir/src/greedy_approach.cpp.o" \
+"CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o" \
+"CMakeFiles/DA2.dir/src/menu_displaying.cpp.o" \
 "CMakeFiles/DA2.dir/src/Setup.cpp.o" \
-"CMakeFiles/DA2.dir/src/UserInput.cpp.o"
+"CMakeFiles/DA2.dir/src/utils.cpp.o" \
+"CMakeFiles/DA2.dir/src/main.cpp.o" \
+"CMakeFiles/DA2.dir/src/ilp.cpp.o" \
+"CMakeFiles/DA2.dir/src/hybrid.cpp.o"
 
 # External object files for target DA2
 DA2_EXTERNAL_OBJECTS =
 
-DA2: CMakeFiles/DA2.dir/src/main.cpp.o
-DA2: CMakeFiles/DA2.dir/src/BruteForce.cpp.o
-DA2: CMakeFiles/DA2.dir/src/DynamicProgramming.cpp.o
-DA2: CMakeFiles/DA2.dir/src/GreedyApproach.cpp.o
-DA2: CMakeFiles/DA2.dir/src/ILP.cpp.o
-DA2: CMakeFiles/DA2.dir/src/MenuDisplaying.cpp.o
+DA2: CMakeFiles/DA2.dir/src/brute_force.cpp.o
+DA2: CMakeFiles/DA2.dir/src/dynamic_programming.cpp.o
+DA2: CMakeFiles/DA2.dir/src/greedy_approach.cpp.o
+DA2: CMakeFiles/DA2.dir/src/genetic_knapsack.cpp.o
+DA2: CMakeFiles/DA2.dir/src/menu_displaying.cpp.o
 DA2: CMakeFiles/DA2.dir/src/Setup.cpp.o
-DA2: CMakeFiles/DA2.dir/src/UserInput.cpp.o
+DA2: CMakeFiles/DA2.dir/src/utils.cpp.o
+DA2: CMakeFiles/DA2.dir/src/main.cpp.o
+DA2: CMakeFiles/DA2.dir/src/ilp.cpp.o
+DA2: CMakeFiles/DA2.dir/src/hybrid.cpp.o
 DA2: CMakeFiles/DA2.dir/build.make
+DA2: /System/Volumes/Data/Users/marianaalmeida/Desktop/Uni/DA/or-tools_arm64_macOS-14.4.1_cpp_v9.10.4067/lib/libortools.9.10.dylib
 DA2: CMakeFiles/DA2.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CXX executable DA2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/marianaalmeida/Desktop/Uni/DA/DA2/cmake-build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable DA2"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/DA2.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

@@ -1,9 +1,8 @@
 #include <iostream>
 #include <limits>
 #include <string>
-#include <regex>
 #include <fstream>
-#include <vector>
+#include "../include/utils.h"
 
 int getValidInt(const std::string& prompt) {
     int value;
@@ -20,4 +19,16 @@ int getValidInt(const std::string& prompt) {
     }
 }
 
+std::vector<bool> extractSolutionFromPallets(std::vector<Pallet>& pallets) {
+    std::vector<bool> solution;
+    solution.reserve(pallets.size());
+
+    for (const Pallet& pallet : pallets) {
+        solution.push_back(pallet.used);
+    }
+    for (auto& pallet : pallets) {
+        pallet.used = false;
+    }
+    return solution;
+}
 

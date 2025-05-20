@@ -4,7 +4,7 @@
 # compile CXX with /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/Users/marianaalmeida/Desktop/Uni/DA/DA2/include -I/Users/marianaalmeida/Desktop/Uni/DA/DA2/src
+CXX_INCLUDES = -I/Users/marianaalmeida/Desktop/Uni/DA/DA2/include -I/Users/marianaalmeida/Desktop/Uni/DA/DA2/src -I/System/Volumes/Data/Users/marianaalmeida/Desktop/Uni/DA/or-tools_arm64_macOS-14.4.1_cpp_v9.10.4067/include
 
 CXX_FLAGSarm64 = -g -std=gnu++20 -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -mmacosx-version-min=15.0 -fcolor-diagnostics
 

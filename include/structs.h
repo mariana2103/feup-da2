@@ -1,6 +1,6 @@
 
-#ifndef PALLET_H
-#define PALLET_H
+#ifndef STRUCTS_H
+#define STRUCTS_H
 
 struct Pallet {
   int i; // index
@@ -14,4 +14,4 @@ struct Truck {
   int p; // number of pallets
 };
 
-#endif //PALLET_H
+#endif //STRUCTS_H

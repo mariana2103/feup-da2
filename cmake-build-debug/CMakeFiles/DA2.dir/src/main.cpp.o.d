@@ -956,12 +956,12 @@ CMakeFiles/DA2.dir/src/main.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk/usr/include/c++/v1/__format/formatter_tuple.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk/usr/include/c++/v1/print \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk/usr/include/unistd.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/Structs.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/Setup.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/DynamicProgramming.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/../include/Structs.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/BruteForce.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/GreedyApproach.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/ILP.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/MenuDisplaying.h \
-  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/UserInput.h
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/structs.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/setup.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/dynamic_programming.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/brute_force.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/greedy_approach.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/genetic_knapsack.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/hybrid.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/menu_displaying.h \
+  /Users/marianaalmeida/Desktop/Uni/DA/DA2/src/../include/utils.h
