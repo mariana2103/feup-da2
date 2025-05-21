@@ -1,0 +1,32 @@
+\doxysection{structs.\+h}
+\hypertarget{structs_8h_source}{}\label{structs_8h_source}\index{include/structs.h@{include/structs.h}}
+\mbox{\hyperlink{structs_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ STRUCTS\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ STRUCTS\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00005\ \textcolor{comment}{\ *\ @brief\ Represents\ a\ pallet\ with\ its\ properties.}}
+\DoxyCodeLine{00006\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ This\ struct\ stores\ information\ about\ a\ pallet,\ including\ its\ index,\ weight,\ value,\ and\ whether\ it\ is\ currently\ being\ used\ in\ a\ solution.}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00009\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structPallet}{Pallet}}\ \{}
+\DoxyCodeLine{00010\ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structPallet_ab5dda8d8b4cdb3cd45232a0e9456713a}{i}};\ \textcolor{comment}{//\ index}}
+\DoxyCodeLine{00011\ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structPallet_a5619b6dedb1943294aa849b76185fb30}{w}};\ \textcolor{comment}{//\ weight}}
+\DoxyCodeLine{00012\ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structPallet_af1409e0f873ff670d73b427783d46129}{v}};\ \textcolor{comment}{//\ value}}
+\DoxyCodeLine{00013\ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{structPallet_a2a88253828a650e4b5fb771609f50700}{used}};}
+\DoxyCodeLine{00014\ \};}
+\DoxyCodeLine{00015\ }
+\DoxyCodeLine{00016\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ *\ @brief\ Represents\ a\ truck\ with\ its\ capacity\ and\ pallet\ constraints.}}
+\DoxyCodeLine{00018\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00019\ \textcolor{comment}{\ *\ This\ struct\ stores\ information\ about\ a\ truck,\ including\ its\ maximum\ weight\ capacity\ and\ the\ number\ of\ pallets\ it\ can\ carry.}}
+\DoxyCodeLine{00020\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00021\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structTruck}{Truck}}\ \{}
+\DoxyCodeLine{00022\ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structTruck_a2e2be642e4b590b49000a34891b85523}{c}};\ \textcolor{comment}{//\ weight\ capacity}}
+\DoxyCodeLine{00023\ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{structTruck_af5a772ff9240d1d1ae1977a2a171f8d4}{p}};\ \textcolor{comment}{//\ number\ of\ pallets}}
+\DoxyCodeLine{00024\ \};}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//STRUCTS\_H}}
+
+\end{DoxyCode}

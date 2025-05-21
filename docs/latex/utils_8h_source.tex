@@ -1,0 +1,35 @@
+\doxysection{utils.\+h}
+\hypertarget{utils_8h_source}{}\label{utils_8h_source}\index{include/utils.h@{include/utils.h}}
+\mbox{\hyperlink{utils_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ UTILS\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ UTILS\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{structs_8h}{structs.h}}"{}}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *\ @brief\ Prompts\ the\ user\ for\ an\ integer\ input\ and\ validates\ it.}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ This\ function\ displays\ a\ prompt\ to\ the\ user\ and\ repeatedly\ asks\ for\ input\ until\ a\ valid\ integer\ is\ provided.}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ It\ handles\ invalid\ input\ by\ clearing\ the\ error\ state\ and\ ignoring\ the\ rest\ of\ the\ line.}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *\ @param\ prompt\ The\ message\ displayed\ to\ the\ user\ asking\ for\ input}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ @return\ int\ The\ valid\ integer\ entered\ by\ the\ user.}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00016\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{utils_8h_ad9c31e49f36736fc45b179497b6810fb}{getValidInt}}(\textcolor{keyword}{const}\ std::string\&\ prompt);}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00019\ \textcolor{comment}{\ *\ @brief\ Extracts\ the\ solution\ (usage\ status)\ from\ a\ vector\ of\ pallets.}}
+\DoxyCodeLine{00020\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00021\ \textcolor{comment}{\ *\ This\ function\ iterates\ over\ the\ provided\ pallets\ and\ collects\ their\ usage\ status\ ('used'\ field)\ into\ a\ vector\ of\ booleans.}}
+\DoxyCodeLine{00022\ \textcolor{comment}{\ *\ After\ extraction,\ it\ resets\ the\ 'used'\ status\ of\ all\ pallets\ to\ false.}}
+\DoxyCodeLine{00023\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00024\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ to\ extract\ the\ solution\ from.}}
+\DoxyCodeLine{00025\ \textcolor{comment}{\ *\ @return\ std::vector<bool>\ A\ vector\ of\ booleans\ representing\ the\ usage\ status\ of\ each\ pallet.}}
+\DoxyCodeLine{00026\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00027\ std::vector<bool>\ \mbox{\hyperlink{utils_8h_ac5b0fe86c816a598e7a149052142446b}{extractSolutionFromPallets}}(std::vector<Pallet>\&\ pallets);}
+\DoxyCodeLine{00028\ }
+\DoxyCodeLine{00029\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ UTILS\_H}}
+
+\end{DoxyCode}

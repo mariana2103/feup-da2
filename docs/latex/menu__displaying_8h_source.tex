@@ -1,0 +1,59 @@
+\doxysection{menu\+\_\+displaying.\+h}
+\hypertarget{menu__displaying_8h_source}{}\label{menu__displaying_8h_source}\index{include/menu\_displaying.h@{include/menu\_displaying.h}}
+\mbox{\hyperlink{menu__displaying_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ MENU\_UTILS\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ MENU\_UTILS\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{structs_8h}{structs.h}}"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ @brief\ Displays\ detailed\ information\ about\ the\ pallets\ and\ truck.}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ This\ function\ prints\ the\ index,\ weight,\ and\ value\ of\ each\ pallet,\ followed\ by\ the\ truck's\ capacity\ and\ the\ number\ of\ pallets\ it\ can\ carry.}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ to\ display.}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ @param\ truck\ A\ Truck\ object\ containing\ capacity\ and\ pallet\ count.}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00016\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_aaa827e294af1c1beed4eb948f52aefc2}{displayInfo}}(\textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck);}
+\DoxyCodeLine{00017\ }
+\DoxyCodeLine{00018\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00019\ \textcolor{comment}{\ *\ @brief\ Displays\ the\ main\ menu\ for\ algorithm\ selection.}}
+\DoxyCodeLine{00020\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00021\ \textcolor{comment}{\ *\ This\ function\ prints\ the\ available\ knapsack-\/solving\ algorithms\ and\ options\ for\ the\ user\ to\ choose\ from.}}
+\DoxyCodeLine{00022\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00023\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_a3f59019099538e8aa23e72a544461c26}{displayMainMenu}}();}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00025\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00026\ \textcolor{comment}{\ *\ @brief\ Displays\ the\ dataset\ selection\ menu.}}
+\DoxyCodeLine{00027\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00028\ \textcolor{comment}{\ *\ This\ function\ prints\ a\ menu\ prompting\ the\ user\ to\ select\ a\ dataset\ for\ the\ knapsack\ problem.}}
+\DoxyCodeLine{00029\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00030\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_ae31a23998c120995d865b7f9acc7c14c}{displayDatasetMenu}}();}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00032\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00033\ \textcolor{comment}{\ *\ @brief\ Displays\ the\ results\ of\ the\ knapsack\ algorithm.}}
+\DoxyCodeLine{00034\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00035\ \textcolor{comment}{\ *\ This\ function\ prints\ a\ formatted\ table\ of\ selected\ pallets,\ including\ their\ index,\ weight,\ and\ value,\ followed\ by\ a\ summary\ of\ the\ total\ weight\ and\ value.}}
+\DoxyCodeLine{00036\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00037\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ representing\ the\ selected\ items.}}
+\DoxyCodeLine{00038\ \textcolor{comment}{\ *\ @param\ maxWeight\ The\ maximum\ weight\ capacity\ of\ the\ truck.}}
+\DoxyCodeLine{00039\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00040\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_a377b04ef2e7909332bccb77f590b0d31}{displayResult}}(\textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keywordtype}{int}\ maxWeight);}
+\DoxyCodeLine{00041\ }
+\DoxyCodeLine{00042\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00043\ \textcolor{comment}{\ *\ @brief\ Displays\ results\ from\ multiple\ algorithms\ for\ comparison.}}
+\DoxyCodeLine{00044\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00045\ \textcolor{comment}{\ *\ This\ function\ iterates\ over\ the\ results\ of\ multiple\ algorithms,\ sets\ the\ 'used'\ status\ of\ pallets\ accordingly,\ and\ displays\ the\ results\ for\ each\ algorithm.}}
+\DoxyCodeLine{00046\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00047\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ to\ be\ displayed.}}
+\DoxyCodeLine{00048\ \textcolor{comment}{\ *\ @param\ allUsedItems\ A\ vector\ of\ vectors,\ where\ each\ inner\ vector\ represents\ the\ selected\ pallets\ for\ an\ algorithm.}}
+\DoxyCodeLine{00049\ \textcolor{comment}{\ *\ @param\ maxWeight\ The\ maximum\ weight\ capacity\ of\ the\ truck.}}
+\DoxyCodeLine{00050\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00051\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_a24adf3703352df9af05f709866a48d4c}{displayMultipleResult}}(\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ std::vector<std::vector<bool>>\&\ allUsedItems,\ \textcolor{keywordtype}{int}\ maxWeight);}
+\DoxyCodeLine{00052\ }
+\DoxyCodeLine{00053\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MENU\_UTILS\_H}}
+
+\end{DoxyCode}

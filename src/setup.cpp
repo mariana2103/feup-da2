@@ -4,8 +4,6 @@
 #include <iostream>
 #include <iomanip>
 
-
-
 std::string makeFileName(const std::string& prefix, int number) {
     if (number < 0 || number > 99) return "";
     std::ostringstream oss;

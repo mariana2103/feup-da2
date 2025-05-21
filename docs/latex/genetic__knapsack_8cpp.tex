@@ -1,0 +1,45 @@
+\doxysection{src/genetic\+\_\+knapsack.cpp File Reference}
+\hypertarget{genetic__knapsack_8cpp}{}\label{genetic__knapsack_8cpp}\index{src/genetic\_knapsack.cpp@{src/genetic\_knapsack.cpp}}
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include $<$algorithm$>$}\newline
+{\ttfamily \#include $<$random$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include "{}../include/genetic\+\_\+knapsack.\+h"{}}\newline
+Include dependency graph for genetic\+\_\+knapsack.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{genetic__knapsack_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{genetic__knapsack_8cpp_a126e863a41fccb111addc03b3e503534}{fitness}} (const std\+::vector$<$ bool $>$ \&solution, const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&pallets, int max\+Weight)
+\item 
+std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ \mbox{\hyperlink{genetic__knapsack_8cpp_a76da8b9ebf4223f0edcbb4723737f7e1}{generate\+Initial\+Population}} (int pop\+Size, int n)
+\item 
+std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ \mbox{\hyperlink{genetic__knapsack_8cpp_a112c29b7a2c12dd000c303dbff380135}{genetic\+Knapsack}} (const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&pallets, const \mbox{\hyperlink{structTruck}{Truck}} \&truck, int generations, int pop\+Size)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{genetic__knapsack_8cpp_a126e863a41fccb111addc03b3e503534}\label{genetic__knapsack_8cpp_a126e863a41fccb111addc03b3e503534} 
+\index{genetic\_knapsack.cpp@{genetic\_knapsack.cpp}!fitness@{fitness}}
+\index{fitness@{fitness}!genetic\_knapsack.cpp@{genetic\_knapsack.cpp}}
+\doxysubsubsection{\texorpdfstring{fitness()}{fitness()}}
+{\footnotesize\ttfamily int fitness (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ bool $>$ \&}]{solution,  }\item[{const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&}]{pallets,  }\item[{int}]{max\+Weight }\end{DoxyParamCaption})}
+
+\Hypertarget{genetic__knapsack_8cpp_a76da8b9ebf4223f0edcbb4723737f7e1}\label{genetic__knapsack_8cpp_a76da8b9ebf4223f0edcbb4723737f7e1} 
+\index{genetic\_knapsack.cpp@{genetic\_knapsack.cpp}!generateInitialPopulation@{generateInitialPopulation}}
+\index{generateInitialPopulation@{generateInitialPopulation}!genetic\_knapsack.cpp@{genetic\_knapsack.cpp}}
+\doxysubsubsection{\texorpdfstring{generateInitialPopulation()}{generateInitialPopulation()}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ generate\+Initial\+Population (\begin{DoxyParamCaption}\item[{int}]{pop\+Size,  }\item[{int}]{n }\end{DoxyParamCaption})}
+
+\Hypertarget{genetic__knapsack_8cpp_a112c29b7a2c12dd000c303dbff380135}\label{genetic__knapsack_8cpp_a112c29b7a2c12dd000c303dbff380135} 
+\index{genetic\_knapsack.cpp@{genetic\_knapsack.cpp}!geneticKnapsack@{geneticKnapsack}}
+\index{geneticKnapsack@{geneticKnapsack}!genetic\_knapsack.cpp@{genetic\_knapsack.cpp}}
+\doxysubsubsection{\texorpdfstring{geneticKnapsack()}{geneticKnapsack()}}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ genetic\+Knapsack (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&}]{pallets,  }\item[{const \mbox{\hyperlink{structTruck}{Truck}} \&}]{truck,  }\item[{int}]{generations,  }\item[{int}]{pop\+Size }\end{DoxyParamCaption})}
+

@@ -24,7 +24,7 @@ void displayMainMenu() {
     std::cout << "1. Exhaustive (Brute-Force) Approach\n";
     std::cout << "2. Dynamic Programming Approach\n";
     std::cout << "3. Approximation Algorithm (Greedy Approach)\n";
-    std::cout << "4. Hybrid Approach(Genetic + ILP)\n";
+    std::cout << "4. Hybrid Approach (Genetic + ILP)\n";
     std::cout << "5. Run All and Compare\n";
     std::cout << "6. Exit\n";
     std::cout << "==================================\n";

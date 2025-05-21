@@ -1,0 +1,87 @@
+\doxysection{setup.\+h}
+\hypertarget{setup_8h_source}{}\label{setup_8h_source}\index{include/setup.h@{include/setup.h}}
+\mbox{\hyperlink{setup_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ SETUP\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ SETUP\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{structs_8h}{structs.h}}"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ @brief\ Constructs\ a\ filename\ with\ a\ given\ prefix\ and\ number.}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ This\ function\ generates\ a\ filename\ in\ the\ format\ 'prefix\_XX.csv',\ where\ 'XX'\ is\ the\ zero-\/padded\ number.}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *\ The\ file\ is\ assumed\ to\ be\ located\ in\ the\ '../data/'\ directory.}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ @param\ prefix\ The\ prefix\ for\ the\ filename\ (e.g.,\ "{}Pallets"{}\ or\ "{}TruckAndPallets"{}).}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ @param\ number\ The\ numeric\ identifier\ for\ the\ file\ (0-\/99).}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ *\ @return\ std::string\ The\ constructed\ filename,\ or\ an\ empty\ string\ if\ the\ number\ is\ invalid.}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00018\ std::string\ \mbox{\hyperlink{setup_8h_ae901b803ff8104eeb7e1d4fca8b1710e}{makeFileName}}(\textcolor{keyword}{const}\ std::string\&\ prefix,\ \textcolor{keywordtype}{int}\ number);}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00021\ \textcolor{comment}{\ *\ @brief\ Generates\ the\ filename\ for\ a\ pallet\ dataset.}}
+\DoxyCodeLine{00022\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00023\ \textcolor{comment}{\ *\ This\ function\ uses\ 'makeFileName'\ to\ construct\ a\ filename\ for\ a\ pallet\ dataset\ with\ the\ given\ number.}}
+\DoxyCodeLine{00024\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00025\ \textcolor{comment}{\ *\ @param\ number\ The\ numeric\ identifier\ for\ the\ pallet\ dataset\ (0-\/99).}}
+\DoxyCodeLine{00026\ \textcolor{comment}{\ *\ @return\ std::string\ The\ constructed\ filename.}}
+\DoxyCodeLine{00027\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00028\ std::string\ \mbox{\hyperlink{setup_8h_a3393fcaad65bf6e3b516df0445ae97fb}{getPalletFileName}}(\textcolor{keywordtype}{int}\ number);}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00031\ \textcolor{comment}{\ *\ @brief\ Generates\ the\ filename\ for\ a\ truck\ dataset.}}
+\DoxyCodeLine{00032\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00033\ \textcolor{comment}{\ *\ This\ function\ uses\ 'makeFileName'\ to\ construct\ a\ filename\ for\ a\ truck\ dataset\ with\ the\ given\ number.}}
+\DoxyCodeLine{00034\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00035\ \textcolor{comment}{\ *\ @param\ number\ The\ numeric\ identifier\ for\ the\ truck\ dataset\ (0-\/99).}}
+\DoxyCodeLine{00036\ \textcolor{comment}{\ *\ @return\ std::string\ The\ constructed\ filename.}}
+\DoxyCodeLine{00037\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00038\ std::string\ \mbox{\hyperlink{setup_8h_a1181f10ae0b15bad52fad5a376d611e1}{getTruckFileName}}(\textcolor{keywordtype}{int}\ number);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00040\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00041\ \textcolor{comment}{\ *\ @brief\ Opens\ a\ file\ for\ reading.}}
+\DoxyCodeLine{00042\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00043\ \textcolor{comment}{\ *\ This\ function\ attempts\ to\ open\ the\ specified\ file\ and\ prints\ an\ error\ message\ if\ the\ file\ cannot\ be\ opened.}}
+\DoxyCodeLine{00044\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00045\ \textcolor{comment}{\ *\ @param\ filename\ The\ name\ of\ the\ file\ to\ open.}}
+\DoxyCodeLine{00046\ \textcolor{comment}{\ *\ @return\ std::ifstream\ An\ input\ file\ stream\ for\ the\ specified\ file.}}
+\DoxyCodeLine{00047\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00048\ std::ifstream\ \mbox{\hyperlink{setup_8h_a47a0ad414a522968ade23611973b09ca}{openFile}}(\textcolor{keyword}{const}\ std::string\&\ filename);}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00051\ \textcolor{comment}{\ *\ @brief\ Reads\ pallet\ data\ from\ a\ fie\ and\ populates\ a\ vector\ of\ pallets.}}
+\DoxyCodeLine{00052\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00053\ \textcolor{comment}{\ *\ This\ function\ reads\ a\ CSV\ file,\ skips\ the\ header\ line,\ and\ parses\ each\ subsequent\ line\ into\ a\ Pallet\ object,\ which\ is\ added\ to\ the\ provided\ vector.}}
+\DoxyCodeLine{00054\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00055\ \textcolor{comment}{\ *\ @param\ filename\ The\ name\ of\ the\ file\ containing\ pallet\ data.}}
+\DoxyCodeLine{00056\ \textcolor{comment}{\ *\ @param\ pallets\ A\ reference\ to\ a\ vector\ of\ Pallet\ objects\ to\ populate.}}
+\DoxyCodeLine{00057\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00058\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{setup_8h_a7a9f4ab6d3ab62c19454daa72d9998b0}{setPallets}}(\textcolor{keyword}{const}\ std::string\&\ filename,\ std::vector<Pallet>\&\ pallets);}
+\DoxyCodeLine{00059\ }
+\DoxyCodeLine{00060\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00061\ \textcolor{comment}{\ *\ @brief\ Reads\ truck\ data\ from\ a\ file\ and\ populates\ a\ Truck\ object.}}
+\DoxyCodeLine{00062\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00063\ \textcolor{comment}{\ *\ This\ function\ reads\ a\ CSV\ file,\ skips\ the\ header\ line,\ and\ parses\ the\ truck's\ capacity\ and\ pallet\ count\ into\ the\ provided\ Truck\ object.}}
+\DoxyCodeLine{00064\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00065\ \textcolor{comment}{\ *\ @param\ filename\ The\ name\ of\ the\ file\ containing\ truck\ data.}}
+\DoxyCodeLine{00066\ \textcolor{comment}{\ *\ @param\ truck\ A\ reference\ to\ a\ Truck\ object\ to\ populate.}}
+\DoxyCodeLine{00067\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00068\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{setup_8h_abd89a1f18926d35b6f7604fa734320db}{setTruck}}(\textcolor{keyword}{const}\ std::string\&\ filename,\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck);}
+\DoxyCodeLine{00069\ }
+\DoxyCodeLine{00070\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00071\ \textcolor{comment}{\ *\ @brief\ Initializes\ the\ pallets\ and\ truck\ using\ the\ specified\ dataset\ identifier.}}
+\DoxyCodeLine{00072\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00073\ \textcolor{comment}{\ *\ This\ function\ uses\ 'setTruck'\ and\ 'setPallets'\ to\ load\ data\ from\ files\ corresponding\ to\ the\ given\ identifier.}}
+\DoxyCodeLine{00074\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00075\ \textcolor{comment}{\ *\ @param\ identifier\ The\ numeric\ identifier\ for\ the\ dataset\ (0-\/99).}}
+\DoxyCodeLine{00076\ \textcolor{comment}{\ *\ @param\ pallets\ A\ reference\ to\ a\ vector\ of\ Pallet\ objects\ to\ populate.}}
+\DoxyCodeLine{00077\ \textcolor{comment}{\ *\ @param\ truck\ A\ reference\ to\ a\ Truck\ object\ to\ populate.}}
+\DoxyCodeLine{00078\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00079\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{setup_8h_a97be5b6335b6807405b800f310ec3cc4}{setUp}}(\textcolor{keywordtype}{int}\ identifier,\ std::vector<Pallet>\&\ pallets,\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck);}
+\DoxyCodeLine{00080\ }
+\DoxyCodeLine{00081\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ SETUP\_H}}
+
+\end{DoxyCode}

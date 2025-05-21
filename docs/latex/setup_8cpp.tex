@@ -1,0 +1,77 @@
+\doxysection{src/setup.cpp File Reference}
+\hypertarget{setup_8cpp}{}\label{setup_8cpp}\index{src/setup.cpp@{src/setup.cpp}}
+{\ttfamily \#include "{}../include/setup.\+h"{}}\newline
+{\ttfamily \#include $<$fstream$>$}\newline
+{\ttfamily \#include $<$sstream$>$}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$iomanip$>$}\newline
+Include dependency graph for setup.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{setup_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{setup_8cpp_ae901b803ff8104eeb7e1d4fca8b1710e}{make\+File\+Name}} (const std\+::string \&prefix, int number)
+\item 
+std\+::string \mbox{\hyperlink{setup_8cpp_a3393fcaad65bf6e3b516df0445ae97fb}{get\+Pallet\+File\+Name}} (int number)
+\item 
+std\+::string \mbox{\hyperlink{setup_8cpp_a1181f10ae0b15bad52fad5a376d611e1}{get\+Truck\+File\+Name}} (int number)
+\item 
+std\+::ifstream \mbox{\hyperlink{setup_8cpp_a47a0ad414a522968ade23611973b09ca}{open\+File}} (const std\+::string \&filename)
+\item 
+void \mbox{\hyperlink{setup_8cpp_a7a9f4ab6d3ab62c19454daa72d9998b0}{set\+Pallets}} (const std\+::string \&filename, std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&pallets)
+\item 
+void \mbox{\hyperlink{setup_8cpp_abd89a1f18926d35b6f7604fa734320db}{set\+Truck}} (const std\+::string \&filename, \mbox{\hyperlink{structTruck}{Truck}} \&truck)
+\item 
+void \mbox{\hyperlink{setup_8cpp_a97be5b6335b6807405b800f310ec3cc4}{set\+Up}} (int identifier, std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&pallets, \mbox{\hyperlink{structTruck}{Truck}} \&truck)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{setup_8cpp_a3393fcaad65bf6e3b516df0445ae97fb}\label{setup_8cpp_a3393fcaad65bf6e3b516df0445ae97fb} 
+\index{setup.cpp@{setup.cpp}!getPalletFileName@{getPalletFileName}}
+\index{getPalletFileName@{getPalletFileName}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{getPalletFileName()}{getPalletFileName()}}
+{\footnotesize\ttfamily std\+::string get\+Pallet\+File\+Name (\begin{DoxyParamCaption}\item[{int}]{number }\end{DoxyParamCaption})}
+
+\Hypertarget{setup_8cpp_a1181f10ae0b15bad52fad5a376d611e1}\label{setup_8cpp_a1181f10ae0b15bad52fad5a376d611e1} 
+\index{setup.cpp@{setup.cpp}!getTruckFileName@{getTruckFileName}}
+\index{getTruckFileName@{getTruckFileName}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{getTruckFileName()}{getTruckFileName()}}
+{\footnotesize\ttfamily std\+::string get\+Truck\+File\+Name (\begin{DoxyParamCaption}\item[{int}]{number }\end{DoxyParamCaption})}
+
+\Hypertarget{setup_8cpp_ae901b803ff8104eeb7e1d4fca8b1710e}\label{setup_8cpp_ae901b803ff8104eeb7e1d4fca8b1710e} 
+\index{setup.cpp@{setup.cpp}!makeFileName@{makeFileName}}
+\index{makeFileName@{makeFileName}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{makeFileName()}{makeFileName()}}
+{\footnotesize\ttfamily std\+::string make\+File\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{prefix,  }\item[{int}]{number }\end{DoxyParamCaption})}
+
+\Hypertarget{setup_8cpp_a47a0ad414a522968ade23611973b09ca}\label{setup_8cpp_a47a0ad414a522968ade23611973b09ca} 
+\index{setup.cpp@{setup.cpp}!openFile@{openFile}}
+\index{openFile@{openFile}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{openFile()}{openFile()}}
+{\footnotesize\ttfamily std\+::ifstream open\+File (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename }\end{DoxyParamCaption})}
+
+\Hypertarget{setup_8cpp_a7a9f4ab6d3ab62c19454daa72d9998b0}\label{setup_8cpp_a7a9f4ab6d3ab62c19454daa72d9998b0} 
+\index{setup.cpp@{setup.cpp}!setPallets@{setPallets}}
+\index{setPallets@{setPallets}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{setPallets()}{setPallets()}}
+{\footnotesize\ttfamily void set\+Pallets (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename,  }\item[{std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&}]{pallets }\end{DoxyParamCaption})}
+
+\Hypertarget{setup_8cpp_abd89a1f18926d35b6f7604fa734320db}\label{setup_8cpp_abd89a1f18926d35b6f7604fa734320db} 
+\index{setup.cpp@{setup.cpp}!setTruck@{setTruck}}
+\index{setTruck@{setTruck}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{setTruck()}{setTruck()}}
+{\footnotesize\ttfamily void set\+Truck (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{filename,  }\item[{\mbox{\hyperlink{structTruck}{Truck}} \&}]{truck }\end{DoxyParamCaption})}
+
+\Hypertarget{setup_8cpp_a97be5b6335b6807405b800f310ec3cc4}\label{setup_8cpp_a97be5b6335b6807405b800f310ec3cc4} 
+\index{setup.cpp@{setup.cpp}!setUp@{setUp}}
+\index{setUp@{setUp}!setup.cpp@{setup.cpp}}
+\doxysubsubsection{\texorpdfstring{setUp()}{setUp()}}
+{\footnotesize\ttfamily void set\+Up (\begin{DoxyParamCaption}\item[{int}]{identifier,  }\item[{std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&}]{pallets,  }\item[{\mbox{\hyperlink{structTruck}{Truck}} \&}]{truck }\end{DoxyParamCaption})}
+
