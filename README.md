@@ -16,7 +16,7 @@ Multiple Algorithm Approaches
 
 User-Friendly Interface
 
-- Command-line meu«nu for selecting datasets and algorithms.
+- Command-line menu for selecting datasets and algorithms.
 - Displays results in a clear and concise manner.
 
 ---
