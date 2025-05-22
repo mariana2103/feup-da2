@@ -41,7 +41,7 @@ int main() {
                 allSolutions[2] = extractSolutionFromPallets(pallets);
 
                 // Genetic
-                geneticKnapsack(pallets, truck);
+                hybridKnapsack(pallets, truck);
                 allSolutions[3] = extractSolutionFromPallets(pallets);
 
                 displayMultipleResult(pallets, allSolutions, truck.c);

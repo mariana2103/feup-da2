@@ -3,7 +3,6 @@
 #include "../include/genetic_knapsack.h"
 #include "../include/ilp.h"
 #include <vector>
-#include <algorithm>
 
 
 void hybridKnapsack(std::vector<Pallet>& pallets, Truck& truck){
