@@ -76,7 +76,7 @@ void setTruck(const std::string& filename, Truck& truck) {
         truck.c = std::stoi(str_capacity);
         truck.p = std::stoi(str_pallets);
     } catch (const std::exception& e) {
-        std::cerr << "Erro a converter valores do camião na linha: " << line << std::endl;
+        std::cerr << "Error converting values at line: " << line << std::endl;
     }
 }
 

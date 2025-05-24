@@ -1,5 +1,5 @@
 #include <iostream>
-#include "../include/greedy_approach.h"
+#include "../include/ilp.h"
 #include <vector>
 #include "ortools/linear_solver/linear_solver.h"
 
