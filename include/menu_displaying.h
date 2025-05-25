@@ -47,7 +47,9 @@ void displayResult(const std::vector<Pallet>& pallets, int maxWeight);
  * @param pallets A vector of Pallet objects to be displayed.
  * @param allUsedItems A vector of vectors, where each inner vector represents the selected pallets for an algorithm.
  * @param maxWeight The maximum weight capacity of the truck.
+ * @param executionTimes The time that it takes to do each algorithm.
+ * @param tooSlow Gives us the information if the algorithm took more than 5000 ms to compute the dataset.
  */
-void displayMultipleResult( std::vector<Pallet>& pallets, const std::vector<std::vector<bool>>& allUsedItems, int maxWeight);
+void displayMultipleResult( std::vector<Pallet>& pallets, const std::vector<std::vector<bool>>& allUsedItems, int maxWeight, const std::vector<double>& executionTimes);
 
 #endif // MENU_UTILS_H

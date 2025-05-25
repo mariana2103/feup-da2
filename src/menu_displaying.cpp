@@ -60,18 +60,21 @@ void displayResult(const std::vector<Pallet>& pallets, int maxWeight) {
     std::cout << "Total Value: " << totalValue << std::endl;
 }
 
-void displayMultipleResult(std::vector<Pallet>& pallets, const std::vector<std::vector<bool>>& allUsedItems, int maxWeight) {
+void displayMultipleResult(std::vector<Pallet>& pallets, const std::vector<std::vector<bool>>& allUsedItems, int maxWeight, const std::vector<double>& executionTimes) {
     std::vector<std::string> algorithmNames = {
         "Brute Force",
         "Dynamic Programming",
         "Greedy",
-        "Hybrid Approach(Genetic + ILP)"
+        "Hybrid Approach (Genetic + ILP)"
     };
 
     for (size_t i = 0; i < allUsedItems.size(); ++i) {
         std::cout << "\n==========================================" << std::endl;
         std::string algoName = (i < algorithmNames.size()) ? algorithmNames[i] : "Unknown Algorithm";
         std::cout << "Algorithm: " << algoName << std::endl;
+        if (i < executionTimes.size()) {
+            std::cout << "Execution Times: " << executionTimes[i] << " ms" << std::endl;
+        }
         std::cout << "==========================================" << std::endl;
 
         // Setar o vetor used dos pallets conforme allUsedItems[i]
