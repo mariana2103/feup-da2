@@ -52,9 +52,9 @@ int main() {
                 executionTimes[2] = duration.count();
                 allSolutions[2] = extractSolutionFromPallets(pallets);
 
-                // Genetic
+                // Hybrid
                 start = std::chrono::high_resolution_clock::now();
-                geneticKnapsack(pallets, truck);
+                hybridKnapsack(pallets, truck);
                 end = std::chrono::high_resolution_clock::now();
                 duration = std::chrono::duration<double, std::milli>(end - start);
                 executionTimes[3] = duration.count();
