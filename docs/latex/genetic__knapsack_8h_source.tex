@@ -7,45 +7,48 @@
 \DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <vector>}}
 \DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{structs_8h}{structs.h}}"{}}}
 \DoxyCodeLine{00005\ }
-\DoxyCodeLine{00006\ }
-\DoxyCodeLine{00007\ \textcolor{comment}{/*}}
-\DoxyCodeLine{00008\ \textcolor{comment}{\ *\ @brief\ Computes\ the\ fitness\ of\ a\ solution\ for\ the\ knapsack\ problem.}}
-\DoxyCodeLine{00009\ \textcolor{comment}{\ *}}
-\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ The\ fitness\ is\ the\ total\ value\ of\ the\ selected\ pallets\ if\ the\ total\ weight\ is\ within\ capacity.}}
-\DoxyCodeLine{00011\ \textcolor{comment}{\ *\ Otherwise,\ it\ is\ 0.}}
-\DoxyCodeLine{00012\ \textcolor{comment}{\ *}}
-\DoxyCodeLine{00013\ \textcolor{comment}{\ *\ @param\ solution\ A\ vector\ of\ booleans\ representing\ the\ selected\ pallets.}}
-\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ containing\ weight\ and\ value\ information.}}
-\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ @param\ maxWeight\ The\ maximum\ weight\ capacity\ of\ the\ truck.}}
-\DoxyCodeLine{00016\ \textcolor{comment}{\ *\ @return\ int\ The\ fitness\ value\ of\ the\ solution.}}
-\DoxyCodeLine{00017\ \textcolor{comment}{\ */}}
-\DoxyCodeLine{00018\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{genetic__knapsack_8h_a126e863a41fccb111addc03b3e503534}{fitness}}(\textcolor{keyword}{const}\ std::vector<bool>\&\ solution,\ \textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keywordtype}{int}\ maxWeight);}
-\DoxyCodeLine{00019\ }
-\DoxyCodeLine{00020\ \textcolor{comment}{/*}}
-\DoxyCodeLine{00021\ \textcolor{comment}{\ *\ @brief\ Generates\ an\ initial\ population\ of\ random\ solutions\ for\ the\ genetic\ algorithm.}}
-\DoxyCodeLine{00022\ \textcolor{comment}{\ *}}
-\DoxyCodeLine{00023\ \textcolor{comment}{\ *\ Each\ solution\ is\ a\ vector\ of\ booleans\ representing\ whether\ a\ pallet\ is\ selected\ or\ not.}}
-\DoxyCodeLine{00024\ \textcolor{comment}{\ *}}
-\DoxyCodeLine{00025\ \textcolor{comment}{\ *\ @param\ popSize\ The\ size\ of\ the\ population\ to\ generate.}}
-\DoxyCodeLine{00026\ \textcolor{comment}{\ *\ @param\ n\ The\ number\ of\ pallets\ (solution\ vector\ size).}}
-\DoxyCodeLine{00027\ \textcolor{comment}{\ *\ @return\ std::vector<std::vector<bool>>\ A\ vector\ of\ randomly\ generated\ solutions.}}
-\DoxyCodeLine{00028\ \textcolor{comment}{\ */}}
-\DoxyCodeLine{00029\ std::vector<std::vector<bool>>\ \mbox{\hyperlink{genetic__knapsack_8h_a76da8b9ebf4223f0edcbb4723737f7e1}{generateInitialPopulation}}(\textcolor{keywordtype}{int}\ popSize,\ \textcolor{keywordtype}{int}\ n);}
-\DoxyCodeLine{00030\ }
-\DoxyCodeLine{00031\ \textcolor{comment}{/*}}
-\DoxyCodeLine{00032\ \textcolor{comment}{\ *\ @brief\ Solves\ the\ knapsack\ problem\ using\ a\ genetic\ algorithm.}}
-\DoxyCodeLine{00033\ \textcolor{comment}{\ *}}
-\DoxyCodeLine{00034\ \textcolor{comment}{\ *\ This\ function\ evolves\ a\ population\ of\ solutions\ over\ multiple\ generations,\ selecting\ the\ best\ individuals\ and\ applying\ mutations\ to\ explore\ the\ solution\ space.}}
-\DoxyCodeLine{00035\ \textcolor{comment}{\ *\ The\ best\ solution\ found\ is\ returned.}}
-\DoxyCodeLine{00036\ \textcolor{comment}{\ *}}
-\DoxyCodeLine{00037\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ representing\ the\ items\ to\ be\ selected.}}
-\DoxyCodeLine{00038\ \textcolor{comment}{\ *\ @param\ truck\ A\ Truck\ object\ containing\ the\ maximum\ weight\ capacity\ and\ number\ of\ pallets.}}
-\DoxyCodeLine{00039\ \textcolor{comment}{\ *\ @param\ generations\ The\ number\ of\ generations\ to\ evolve\ the\ population.}}
-\DoxyCodeLine{00040\ \textcolor{comment}{\ *\ @param\ popSize\ The\ size\ of\ the\ population.}}
-\DoxyCodeLine{00041\ \textcolor{comment}{\ *\ @return\ std::vector<std::vector<bool>>\ A\ vector\ containing\ the\ best\ solution\ found.}}
-\DoxyCodeLine{00042\ \textcolor{comment}{\ */}}
-\DoxyCodeLine{00043\ std::vector<std::vector<bool>>\ \mbox{\hyperlink{genetic__knapsack_8h_a112c29b7a2c12dd000c303dbff380135}{geneticKnapsack}}(\textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck,\ \textcolor{keywordtype}{int}\ generations,\ \textcolor{keywordtype}{int}\ popSize);}
-\DoxyCodeLine{00044\ }
-\DoxyCodeLine{00045\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ GENETIC\_KNAPSACK\_H}}
+\DoxyCodeLine{00006\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00007\ \textcolor{comment}{\ *\ @brief\ Computes\ the\ fitness\ of\ a\ solution\ for\ the\ knapsack\ problem.}}
+\DoxyCodeLine{00008\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00009\ \textcolor{comment}{\ *\ The\ fitness\ is\ the\ total\ value\ of\ the\ selected\ pallets\ if\ the\ total\ weight\ is\ within\ capacity.}}
+\DoxyCodeLine{00010\ \textcolor{comment}{\ *\ Otherwise,\ it\ is\ 0.}}
+\DoxyCodeLine{00011\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00012\ \textcolor{comment}{\ *\ @param\ solution\ A\ vector\ of\ booleans\ representing\ the\ selected\ pallets.}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ containing\ weight\ and\ value\ information.}}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ *\ @param\ maxWeight\ The\ maximum\ weight\ capacity\ of\ the\ truck.}}
+\DoxyCodeLine{00015\ \textcolor{comment}{\ *\ @return\ int\ The\ fitness\ value\ of\ the\ solution.}}
+\DoxyCodeLine{00016\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00017\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{genetic__knapsack_8h_a126e863a41fccb111addc03b3e503534}{fitness}}(\textcolor{keyword}{const}\ std::vector<bool>\&\ solution,\ \textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keywordtype}{int}\ maxWeight);}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00019\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00020\ \textcolor{comment}{\ *\ @brief\ Generates\ an\ initial\ population\ of\ random\ solutions\ for\ the\ genetic\ algorithm.}}
+\DoxyCodeLine{00021\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00022\ \textcolor{comment}{\ *\ Each\ solution\ is\ a\ vector\ of\ booleans\ representing\ whether\ a\ pallet\ is\ selected\ or\ not.}}
+\DoxyCodeLine{00023\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00024\ \textcolor{comment}{\ *\ @param\ popSize\ The\ size\ of\ the\ population\ to\ generate.}}
+\DoxyCodeLine{00025\ \textcolor{comment}{\ *\ @param\ n\ The\ number\ of\ pallets\ (solution\ vector\ size).}}
+\DoxyCodeLine{00026\ \textcolor{comment}{\ *\ @return\ std::vector<std::vector<bool>>\ A\ vector\ of\ randomly\ generated\ solutions.}}
+\DoxyCodeLine{00027\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00028\ std::vector<std::vector<bool>>\ \mbox{\hyperlink{genetic__knapsack_8h_a76da8b9ebf4223f0edcbb4723737f7e1}{generateInitialPopulation}}(\textcolor{keywordtype}{int}\ popSize,\ \textcolor{keywordtype}{int}\ n);}
+\DoxyCodeLine{00029\ }
+\DoxyCodeLine{00030\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00031\ \textcolor{comment}{\ *\ @brief\ Solves\ the\ knapsack\ problem\ using\ a\ genetic\ algorithm.}}
+\DoxyCodeLine{00032\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00033\ \textcolor{comment}{\ *\ This\ function\ evolves\ a\ population\ of\ solutions\ over\ multiple\ generations,\ selecting\ the\ best\ individuals\ and\ applying\ mutations\ to\ explore\ the\ solution\ space.}}
+\DoxyCodeLine{00034\ \textcolor{comment}{\ *\ The\ best\ solution\ found\ is\ returned.}}
+\DoxyCodeLine{00035\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00036\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ representing\ the\ items\ to\ be\ selected.}}
+\DoxyCodeLine{00037\ \textcolor{comment}{\ *\ @param\ truck\ A\ Truck\ object\ containing\ the\ maximum\ weight\ capacity\ and\ number\ of\ pallets.}}
+\DoxyCodeLine{00038\ \textcolor{comment}{\ *\ @param\ generations\ The\ number\ of\ generations\ to\ evolve\ the\ population.}}
+\DoxyCodeLine{00039\ \textcolor{comment}{\ *\ @param\ popSize\ The\ size\ of\ the\ population.}}
+\DoxyCodeLine{00040\ \textcolor{comment}{\ *\ @return\ std::vector<std::vector<bool>>\ A\ vector\ containing\ the\ best\ solution\ found.}}
+\DoxyCodeLine{00041\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00042\ std::vector<std::vector<bool>>\ \mbox{\hyperlink{genetic__knapsack_8h_a5c36a133588e2770ff247bf7437c31c3}{geneticKnapsack}}(\textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck,\ \textcolor{keywordtype}{int}\ generations\ =100,\ \textcolor{keywordtype}{int}\ popSize=\ 50);}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{comment}{/*}}
+\DoxyCodeLine{00045\ \textcolor{comment}{\ *\ @complexity:\ O(generations\ *\ popSize\ *\ nº\ of\ pallets)\ time,\ O(generations\ *\ nª\ of\ pallets)\ space}}
+\DoxyCodeLine{00046\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00047\ }
+\DoxyCodeLine{00048\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ GENETIC\_KNAPSACK\_H}}
 
 \end{DoxyCode}

@@ -51,9 +51,11 @@
 \DoxyCodeLine{00047\ \textcolor{comment}{\ *\ @param\ pallets\ A\ vector\ of\ Pallet\ objects\ to\ be\ displayed.}}
 \DoxyCodeLine{00048\ \textcolor{comment}{\ *\ @param\ allUsedItems\ A\ vector\ of\ vectors,\ where\ each\ inner\ vector\ represents\ the\ selected\ pallets\ for\ an\ algorithm.}}
 \DoxyCodeLine{00049\ \textcolor{comment}{\ *\ @param\ maxWeight\ The\ maximum\ weight\ capacity\ of\ the\ truck.}}
-\DoxyCodeLine{00050\ \textcolor{comment}{\ */}}
-\DoxyCodeLine{00051\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_a24adf3703352df9af05f709866a48d4c}{displayMultipleResult}}(\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ std::vector<std::vector<bool>>\&\ allUsedItems,\ \textcolor{keywordtype}{int}\ maxWeight);}
-\DoxyCodeLine{00052\ }
-\DoxyCodeLine{00053\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MENU\_UTILS\_H}}
+\DoxyCodeLine{00050\ \textcolor{comment}{\ *\ @param\ executionTimes\ The\ time\ that\ it\ takes\ to\ do\ each\ algorithm.}}
+\DoxyCodeLine{00051\ \textcolor{comment}{\ *\ @param\ tooSlow\ Gives\ us\ the\ information\ if\ the\ algorithm\ took\ more\ than\ 5000\ ms\ to\ compute\ the\ dataset.}}
+\DoxyCodeLine{00052\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00053\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{menu__displaying_8h_a4a0d3daf3bac44fa1dde50f1bcb99e01}{displayMultipleResult}}(\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ std::vector<std::vector<bool>>\&\ allUsedItems,\ \textcolor{keywordtype}{int}\ maxWeight,\ \textcolor{keyword}{const}\ std::vector<double>\&\ executionTimes);}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ MENU\_UTILS\_H}}
 
 \end{DoxyCode}

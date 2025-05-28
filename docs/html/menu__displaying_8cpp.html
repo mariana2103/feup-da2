@@ -116,8 +116,8 @@ Functions</h2></td></tr>
 <tr class="separator:ae31a23998c120995d865b7f9acc7c14c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a377b04ef2e7909332bccb77f590b0d31" id="r_a377b04ef2e7909332bccb77f590b0d31"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu__displaying_8cpp.html#a377b04ef2e7909332bccb77f590b0d31">displayResult</a> (const std::vector&lt; <a class="el" href="structPallet.html">Pallet</a> &gt; &amp;pallets, int maxWeight)</td></tr>
 <tr class="separator:a377b04ef2e7909332bccb77f590b0d31"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a24adf3703352df9af05f709866a48d4c" id="r_a24adf3703352df9af05f709866a48d4c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu__displaying_8cpp.html#a24adf3703352df9af05f709866a48d4c">displayMultipleResult</a> (std::vector&lt; <a class="el" href="structPallet.html">Pallet</a> &gt; &amp;pallets, const std::vector&lt; std::vector&lt; bool &gt; &gt; &amp;allUsedItems, int maxWeight)</td></tr>
-<tr class="separator:a24adf3703352df9af05f709866a48d4c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a0d3daf3bac44fa1dde50f1bcb99e01" id="r_a4a0d3daf3bac44fa1dde50f1bcb99e01"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="menu__displaying_8cpp.html#a4a0d3daf3bac44fa1dde50f1bcb99e01">displayMultipleResult</a> (std::vector&lt; <a class="el" href="structPallet.html">Pallet</a> &gt; &amp;pallets, const std::vector&lt; std::vector&lt; bool &gt; &gt; &amp;allUsedItems, int maxWeight, const std::vector&lt; double &gt; &amp;executionTimes)</td></tr>
+<tr class="separator:a4a0d3daf3bac44fa1dde50f1bcb99e01"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Function Documentation</h2>
 <a id="ae31a23998c120995d865b7f9acc7c14c" name="ae31a23998c120995d865b7f9acc7c14c"></a>
@@ -182,8 +182,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a24adf3703352df9af05f709866a48d4c" name="a24adf3703352df9af05f709866a48d4c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a24adf3703352df9af05f709866a48d4c">&#9670;&#160;</a></span>displayMultipleResult()</h2>
+<a id="a4a0d3daf3bac44fa1dde50f1bcb99e01" name="a4a0d3daf3bac44fa1dde50f1bcb99e01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a0d3daf3bac44fa1dde50f1bcb99e01">&#9670;&#160;</a></span>displayMultipleResult()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -204,7 +204,13 @@ Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">int&#160;</td>
-          <td class="paramname"><em>maxWeight</em>&#160;</td>
+          <td class="paramname"><em>maxWeight</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; double &gt; &amp;&#160;</td>
+          <td class="paramname"><em>executionTimes</em>&#160;</td>
         </tr>
         <tr>
           <td></td>

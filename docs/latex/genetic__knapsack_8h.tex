@@ -2,16 +2,14 @@
 \hypertarget{genetic__knapsack_8h}{}\label{genetic__knapsack_8h}\index{include/genetic\_knapsack.h@{include/genetic\_knapsack.h}}
 {\ttfamily \#include $<$vector$>$}\newline
 {\ttfamily \#include "{}structs.\+h"{}}\newline
-Include dependency graph for genetic\+\_\+knapsack.\+h\+:
-\nopagebreak
+Include dependency graph for genetic\+\_\+knapsack.\+h\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
 \includegraphics[width=232pt]{genetic__knapsack_8h__incl}
 \end{center}
 \end{figure}
-This graph shows which files directly or indirectly include this file\+:
-\nopagebreak
+This graph shows which files directly or indirectly include this file\+:\nopagebreak
 \begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -25,7 +23,7 @@ int \mbox{\hyperlink{genetic__knapsack_8h_a126e863a41fccb111addc03b3e503534}{fit
 \item 
 std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ \mbox{\hyperlink{genetic__knapsack_8h_a76da8b9ebf4223f0edcbb4723737f7e1}{generate\+Initial\+Population}} (int pop\+Size, int n)
 \item 
-std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ \mbox{\hyperlink{genetic__knapsack_8h_a112c29b7a2c12dd000c303dbff380135}{genetic\+Knapsack}} (const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&pallets, const \mbox{\hyperlink{structTruck}{Truck}} \&truck, int generations, int pop\+Size)
+std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ \mbox{\hyperlink{genetic__knapsack_8h_a5c36a133588e2770ff247bf7437c31c3}{genetic\+Knapsack}} (const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&pallets, const \mbox{\hyperlink{structTruck}{Truck}} \&truck, int generations=100, int pop\+Size=50)
 \end{DoxyCompactItemize}
 
 
@@ -42,9 +40,9 @@ std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ \mbox{\hyperlink{genetic__knapsac
 \doxysubsubsection{\texorpdfstring{generateInitialPopulation()}{generateInitialPopulation()}}
 {\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ generate\+Initial\+Population (\begin{DoxyParamCaption}\item[{int}]{pop\+Size,  }\item[{int}]{n }\end{DoxyParamCaption})}
 
-\Hypertarget{genetic__knapsack_8h_a112c29b7a2c12dd000c303dbff380135}\label{genetic__knapsack_8h_a112c29b7a2c12dd000c303dbff380135} 
+\Hypertarget{genetic__knapsack_8h_a5c36a133588e2770ff247bf7437c31c3}\label{genetic__knapsack_8h_a5c36a133588e2770ff247bf7437c31c3} 
 \index{genetic\_knapsack.h@{genetic\_knapsack.h}!geneticKnapsack@{geneticKnapsack}}
 \index{geneticKnapsack@{geneticKnapsack}!genetic\_knapsack.h@{genetic\_knapsack.h}}
 \doxysubsubsection{\texorpdfstring{geneticKnapsack()}{geneticKnapsack()}}
-{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ genetic\+Knapsack (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&}]{pallets,  }\item[{const \mbox{\hyperlink{structTruck}{Truck}} \&}]{truck,  }\item[{int}]{generations,  }\item[{int}]{pop\+Size }\end{DoxyParamCaption})}
+{\footnotesize\ttfamily std\+::vector$<$ std\+::vector$<$ bool $>$ $>$ genetic\+Knapsack (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ \mbox{\hyperlink{structPallet}{Pallet}} $>$ \&}]{pallets,  }\item[{const \mbox{\hyperlink{structTruck}{Truck}} \&}]{truck,  }\item[{int}]{generations = {\ttfamily 100},  }\item[{int}]{pop\+Size = {\ttfamily 50} }\end{DoxyParamCaption})}
 

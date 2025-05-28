@@ -18,9 +18,11 @@
 \DoxyCodeLine{00014\ \textcolor{comment}{\ *\ @param\ truck\ A\ Truck\ object\ containing\ the\ maximum\ weight\ capacity\ and\ number\ of\ pallets.}}
 \DoxyCodeLine{00015\ \textcolor{comment}{\ *\ @param\ gaSolution\ A\ vector\ of\ booleans\ representing\ the\ fallback\ solution\ from\ the\ greedy\ algorithm.}}
 \DoxyCodeLine{00016\ \textcolor{comment}{\ *\ @return\ std::vector<bool>\ A\ vector\ of\ booleans\ indicating\ which\ pallets\ are\ selected\ in\ the\ refined\ solution.}}
-\DoxyCodeLine{00017\ \textcolor{comment}{\ */}}
-\DoxyCodeLine{00018\ std::vector<bool>\ \mbox{\hyperlink{ilp_8h_a883c89c7bf464a07264a6f0107627b3e}{ilp}}(\textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck,\ \textcolor{keyword}{const}\ std::vector<bool>\&\ gaSolution);}
-\DoxyCodeLine{00019\ }
-\DoxyCodeLine{00020\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//ILP\_H}}
+\DoxyCodeLine{00017\ \textcolor{comment}{\ *}}
+\DoxyCodeLine{00018\ \textcolor{comment}{\ *\ @complexity\ NP-\/hard\ time\ (falls\ back\ to\ O(n\ log\ n)\ if\ no\ solution\ found),\ O(nW)\ +\ O(n)\ space}}
+\DoxyCodeLine{00019\ \textcolor{comment}{\ */}}
+\DoxyCodeLine{00020\ std::vector<bool>\ \mbox{\hyperlink{ilp_8h_a883c89c7bf464a07264a6f0107627b3e}{ilp}}(\textcolor{keyword}{const}\ std::vector<Pallet>\&\ pallets,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{structTruck}{Truck}}\&\ truck,\ \textcolor{keyword}{const}\ std::vector<bool>\&\ gaSolution);}
+\DoxyCodeLine{00021\ }
+\DoxyCodeLine{00022\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//ILP\_H}}
 
 \end{DoxyCode}
