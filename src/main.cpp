@@ -28,19 +28,11 @@ int main() {
                 std::vector<std::vector<bool>> allSolutions(4, std::vector<bool>(pallets.size(), false));
                 std::vector<double> executionTimes(4, 0.0);
 
-                // Brute Force
+                // Dynamic Programming
                 auto start = std::chrono::high_resolution_clock::now();
-                bruteForce(pallets, truck);
+                dynamicProgramming(pallets, truck);
                 auto end = std::chrono::high_resolution_clock::now();
                 auto duration = std::chrono::duration<double, std::milli>(end - start);
-                executionTimes[0] = duration.count();
-                allSolutions[0] = extractSolutionFromPallets(pallets);
-
-                // Dynamic Programming
-                start = std::chrono::high_resolution_clock::now();
-                dynamicProgramming(pallets, truck);
-                end = std::chrono::high_resolution_clock::now();
-                duration = std::chrono::duration<double, std::milli>(end - start);
                 executionTimes[1] = duration.count();
                 allSolutions[1] = extractSolutionFromPallets(pallets);
 

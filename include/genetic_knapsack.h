@@ -41,4 +41,8 @@ std::vector<std::vector<bool>> generateInitialPopulation(int popSize, int n);
  */
 std::vector<std::vector<bool>> geneticKnapsack(const std::vector<Pallet>& pallets, const Truck& truck, int generations =100, int popSize= 50);
 
+/*
+ * @complexity: O(generations * popSize * nº of pallets) time, O(generations * nª of pallets) space
+ */
+
 #endif // GENETIC_KNAPSACK_H
